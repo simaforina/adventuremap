@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Weekend Escape Poland
 
-## Getting Started
+Next.js app for browsing weekend POIs on a Leaflet map, scoped by Polish voivodeship, with mock data and a deterministic mock “AI” search layer.
 
-First, run the development server:
+## Requirements
+
+- **Node.js** 20+ (LTS recommended)
+- **npm** (or `pnpm` / `yarn` if you prefer)
+
+## Setup
 
 ```bash
+npm install
+cp .env.example .env.local
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000). Allow location when prompted to resolve voivodeship via bundled GeoJSON + Turf, or pick a region from the dialog. Filters, the 20-marker result policy, mock AI search, and POI details use the current MVP stack.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command       | Description              |
+| ------------- | ------------------------ |
+| `npm run dev` | Next.js dev (Turbopack)  |
+| `npm run build` | Production build      |
+| `npm run start` | Run production server   |
+| `npm run lint`  | ESLint                  |
 
-## Learn More
+## Data and map assets
 
-To learn more about Next.js, take a look at the following resources:
+- **Mock POIs**: `src/domain/poi/mock-dolnoslaskie.json` (Lower Silesia). Each row uses **approximate real-world coordinates** for that name (spread across the voivodeship for map demos). Served via `GET /api/pois`.
+- **Voivodeship boundaries**: `public/geo/voivodeships/poland-voivodeships.geojson` — simplified polygons from [ppatrzyk/polska-geojson](https://github.com/ppatrzyk/polska-geojson) (`wojewodztwa-min`). Client-side point-in-polygon uses [Turf](https://turfjs.org/); near borders simplified geometry can misclassify — production upgrade is **PostGIS** `ST_Contains` (see migration comments).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## OSM tiles
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Default tiles are OpenStreetMap’s public endpoint. Follow the [OSMF tile usage policy](https://operations.osmfoundation.org/policies/tiles/); for production traffic use a commercial CDN (Thunderforest, MapTiler, etc.) and set `NEXT_PUBLIC_MAP_TILE_URL` if you add support in code.
 
-## Deploy on Vercel
+## Supabase (optional)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Schema stub: `supabase/migrations/0001_init.sql`.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+# If using Supabase CLI locally:
+supabase start
+supabase db reset   # applies migrations (+ seed if configured)
+```
+
+Set `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` in `.env.local` when you replace the mock repository with a typed Supabase client.
+
+## Future work
+
+- Swap **MockAISearchProvider** for an OpenAI (or other) provider behind `POST /api/ai/search`.
+- **PostGIS** for voivodeship resolution and spatial POI queries.
+- Auth + synced favorites (see `favorites` table stub).
+- Partner listings and richer dynamic layers.
+
+## License
+
+Third-party data and libraries (OSM, GeoJSON sources, Leaflet, react-leaflet, etc.) remain under their respective licenses. Confirm **react-leaflet** / **vaul** licensing fits your organization before production.

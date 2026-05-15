@@ -1,0 +1,843 @@
+{
+  "events": [
+    {
+      "id": "event_czocha_medieval_2026_05",
+      "title": "Medieval Night at Czocha Castle",
+      "description": "Torchlit courtyard, historical reenactments, and guided dungeon tours.",
+      "category": "medieval",
+      "startDate": "2026-05-10",
+      "endDate": "2026-05-11",
+      "lat": 51.030556,
+      "lng": 15.303611,
+      "placeId": "czocha_castle",
+      "sourceType": "mock_castle_calendar",
+      "tags": [
+        "castle",
+        "evening",
+        "costumes"
+      ],
+      "dynamicSignals": {
+        "familyFriendly": true,
+        "likelyCrowded": true
+      },
+      "poiId": "czocha_castle",
+      "poi": {
+        "id": "czocha_castle",
+        "name": "Czocha Castle",
+        "category": "castle",
+        "region": "Dolnośląskie",
+        "lat": 51.030556,
+        "lng": 15.303611,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.030556%2C15.303611",
+        "tags": [
+          "castle",
+          "lake",
+          "fairytale",
+          "forest",
+          "hotel",
+          "mysterious",
+          "photogenic",
+          "historic",
+          "family_friendly"
+        ],
+        "aiSignals": {
+          "quiet_score": 0.48,
+          "nature_score": 0.84,
+          "family_score": 0.88,
+          "crowd_score": 0.72,
+          "scenic_score": 0.96,
+          "difficulty_score": 0.1,
+          "restoration_score": 0.86
+        },
+        "contextualTags": {
+          "crowded_weekends": true,
+          "quiet_offseason": true,
+          "best_for": [
+            "weekend_trip",
+            "fantasy_vibes",
+            "romantic_trip",
+            "castle_hotel",
+            "photography"
+          ],
+          "fairytale_score": 0.99,
+          "history_score": 0.82,
+          "hotel_inside": true,
+          "ruins": false,
+          "lake_nearby": true,
+          "undergrounds": true
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Zamek_Czocha_front_1.jpg/960px-Zamek_Czocha_front_1.jpg",
+        "description": "Czocha Castle rises on the Polish Shore of Lake Leśniańskie, blending medieval masonry with neo-Gothic rebuilds and modern hotel stays. Marketing from the castle highlights themed tours, events, and lakeside scenery. Traveller reviews alternately praise fairytale photo spots, guide storytelling, and the lakeside setting versus critiques of crowded festival days, uneven maintenance in some wings, or upsell-heavy experiences—check the events calendar before driving in."
+      }
+    },
+    {
+      "id": "event_ksiaz_garden_2026_05",
+      "title": "Baroque Garden Concert Weekend",
+      "category": "concert",
+      "startDate": "2026-05-09",
+      "endDate": "2026-05-10",
+      "lat": 50.842211,
+      "lng": 16.291846,
+      "placeId": "ksiaz_castle",
+      "sourceType": "mock_castle_calendar",
+      "tags": [
+        "music",
+        "terraces"
+      ],
+      "dynamicSignals": {
+        "likelyCrowded": true,
+        "popularity": 0.82
+      },
+      "poiId": "ksiaz_castle",
+      "poi": {
+        "id": "ksiaz_castle",
+        "name": "Książ Castle",
+        "category": "castle",
+        "region": "Dolnośląskie",
+        "lat": 50.842211,
+        "lng": 16.291846,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.842211%2C16.291846",
+        "tags": [
+          "castle",
+          "historic",
+          "undergrounds",
+          "forest",
+          "panoramic_views",
+          "tourist_hotspot",
+          "family_friendly",
+          "photogenic",
+          "gardens"
+        ],
+        "aiSignals": {
+          "quiet_score": 0.32,
+          "nature_score": 0.78,
+          "family_score": 0.9,
+          "crowd_score": 0.9,
+          "scenic_score": 0.97,
+          "difficulty_score": 0.12,
+          "restoration_score": 0.82
+        },
+        "contextualTags": {
+          "crowded_weekends": true,
+          "quiet_offseason": false,
+          "best_for": [
+            "family_daytrip",
+            "castle_tour",
+            "photography",
+            "history_trip",
+            "gardens_walk"
+          ],
+          "fairytale_score": 0.95,
+          "history_score": 0.94,
+          "hotel_inside": true,
+          "ruins": false,
+          "lake_nearby": false,
+          "undergrounds": true
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Ksiaz_-_zamek_01.jpg/960px-Ksiaz_-_zamek_01.jpg",
+        "description": "Książ Castle is one of Poland’s largest residences—terraced Baroque façades, terraced gardens, and wartime tunnel networks beneath Wałbrzych’s hills. The official castle museum promotes guided underground routes and seasonal illuminations. Google reviewers routinely rave about the scale of interiors and grounds yet flag crowds, commercialised events, and long queues on holiday weekends; booking timed entries is a recurring tip."
+      }
+    },
+    {
+      "id": "event_grodno_family_2026_05",
+      "title": "Family Siege Stories & Craft Fair",
+      "category": "family",
+      "startDate": "2026-05-16",
+      "endDate": "2026-05-17",
+      "lat": 50.776389,
+      "lng": 16.408611,
+      "placeId": "grodno_castle",
+      "sourceType": "mock_castle_calendar",
+      "tags": [
+        "kids",
+        "workshops"
+      ],
+      "dynamicSignals": {
+        "familyFriendly": true
+      },
+      "poiId": "grodno_castle",
+      "poi": {
+        "id": "grodno_castle",
+        "name": "Grodno Castle",
+        "category": "castle",
+        "region": "Dolnośląskie",
+        "lat": 50.776389,
+        "lng": 16.408611,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.776389%2C16.408611",
+        "tags": [
+          "castle",
+          "mountains",
+          "lake",
+          "historic",
+          "viewtower",
+          "forest",
+          "hiking",
+          "family_friendly"
+        ],
+        "aiSignals": {
+          "quiet_score": 0.58,
+          "nature_score": 0.86,
+          "family_score": 0.82,
+          "crowd_score": 0.62,
+          "scenic_score": 0.88,
+          "difficulty_score": 0.28,
+          "restoration_score": 0.78
+        },
+        "contextualTags": {
+          "crowded_weekends": true,
+          "quiet_offseason": true,
+          "best_for": [
+            "castle_hike",
+            "lake_views",
+            "short_adventure",
+            "family_trip",
+            "history_walk"
+          ],
+          "fairytale_score": 0.78,
+          "history_score": 0.88,
+          "hotel_inside": false,
+          "ruins": false,
+          "lake_nearby": true,
+          "undergrounds": false
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/ZamekGrodziec.jpg/960px-ZamekGrodziec.jpg",
+        "description": "This entry pins to Zamek Grodziec above Lake Bystrzyckie—a Gothic–Renaissance hillside fortress in Lower Silesia with terraced fortifications overlooking water. Municipal and castle sites outline defensive history and access paths from the lakeshore. Boating and hiking visitors often mention dramatic walls from the water and atmospheric ruins, while castle-specific reviews sometimes note limited opening hours off-season or steep approach paths."
+      }
+    },
+    {
+      "id": "event_bolkow_joust_2026_05",
+      "title": "Knights & Jesters Festival",
+      "category": "festival",
+      "startDate": "2026-05-23",
+      "endDate": "2026-05-24",
+      "lat": 50.921779,
+      "lng": 16.097933,
+      "placeId": "bolkow_castle",
+      "sourceType": "mock_castle_calendar",
+      "tags": [
+        "joust",
+        "medieval"
+      ],
+      "dynamicSignals": {
+        "likelyCrowded": true
+      },
+      "poiId": "bolkow_castle",
+      "poi": {
+        "id": "bolkow_castle",
+        "name": "Bolków Castle",
+        "category": "castle",
+        "region": "Dolnośląskie",
+        "lat": 50.921779,
+        "lng": 16.097933,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.921779%2C16.097933",
+        "tags": [
+          "castle",
+          "ruins",
+          "historic",
+          "fortress",
+          "medieval",
+          "events",
+          "viewpoint"
+        ],
+        "aiSignals": {
+          "quiet_score": 0.62,
+          "nature_score": 0.66,
+          "family_score": 0.7,
+          "crowd_score": 0.45,
+          "scenic_score": 0.8,
+          "difficulty_score": 0.22,
+          "restoration_score": 0.64
+        },
+        "contextualTags": {
+          "crowded_weekends": false,
+          "quiet_offseason": true,
+          "best_for": [
+            "medieval_history",
+            "castle_ruins",
+            "light_trip",
+            "events",
+            "photography"
+          ],
+          "fairytale_score": 0.72,
+          "history_score": 0.9,
+          "hotel_inside": false,
+          "ruins": true,
+          "lake_nearby": false,
+          "undergrounds": false
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/2018_Zamek_w_Bolkowie_02.jpg/960px-2018_Zamek_w_Bolkowie_02.jpg",
+        "description": "Bolków Castle is a brick Teutonic-era hill fortress anchoring the Nysa Łużycka tourism circle, hosting reenactments and concerts in its bailey. Heritage listings stress its medieval defensive plan. Reviews typically celebrate sunsets over the Nyskie Plain and festival atmosphere but warn about slippery cobbles in rain and sparse interiors outside event weekends—ideal for history buffs who enjoy ruin ambience."
+      }
+    },
+    {
+      "id": "event_termy_cieplickie_wellness_2026_05",
+      "title": "Thermal Evening: Sauna & Spa Rituals",
+      "category": "wellness",
+      "startDate": "2026-05-08",
+      "endDate": "2026-05-09",
+      "lat": 50.859713,
+      "lng": 15.68269,
+      "placeId": "termy_cieplickie",
+      "sourceType": "mock_wellness_chain",
+      "tags": [
+        "spa",
+        "sauna"
+      ],
+      "dynamicSignals": {
+        "popularity": 0.71,
+        "likelyCrowded": false
+      },
+      "poiId": "termy_cieplickie",
+      "poi": {
+        "id": "termy_cieplickie",
+        "name": "Termy Cieplickie",
+        "category": "wellness",
+        "region": "Dolnośląskie",
+        "lat": 50.859713,
+        "lng": 15.68269,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.859713%2C15.68269",
+        "tags": [
+          "thermal_spa",
+          "wellness",
+          "mountains",
+          "relax",
+          "family_friendly",
+          "sauna",
+          "indoor_pool",
+          "healing_water"
+        ],
+        "aiSignals": {
+          "quiet_score": 0.54,
+          "nature_score": 0.72,
+          "family_score": 0.86,
+          "crowd_score": 0.66,
+          "scenic_score": 0.74,
+          "difficulty_score": 0.02,
+          "restoration_score": 0.9
+        },
+        "contextualTags": {
+          "crowded_weekends": true,
+          "quiet_offseason": true,
+          "best_for": [
+            "muscle_recovery",
+            "winter_relax",
+            "family_spa",
+            "mountain_trip",
+            "stress_relief"
+          ],
+          "spa_zone": true,
+          "sauna": true,
+          "adults_only_zone": false,
+          "hotel_inside": false
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Jelenia_Gora_Termy_Cieplice_2.jpg/960px-Jelenia_Gora_Termy_Cieplice_2.jpg",
+        "description": "Termy Cieplickie in Jelenia Góra’s historic Cieplice district pairs deep geothermal pools, saunas, and medical-spa heritage near theatre colonnades. City spa brochures cite mineral-water chemistry. Guests compliment slide variety for kids and mountain-trip recovery soaks yet mention locker-room bustle, acoustics in peak holiday sessions, and extra fees for premium saunas."
+      }
+    },
+    {
+      "id": "event_malinowy_zdroj_yoga_2026_05",
+      "title": "Weekend Yoga & Mineral Pools",
+      "description": "Slow mornings, guided meditation, and long soaks.",
+      "category": "wellness",
+      "startDate": "2026-05-15",
+      "endDate": "2026-05-17",
+      "lat": 50.360833,
+      "lng": 20.885278,
+      "placeId": "malinowy_zdroj",
+      "sourceType": "mock_wellness_chain",
+      "tags": [
+        "yoga",
+        "retreat"
+      ],
+      "dynamicSignals": {
+        "familyFriendly": false
+      },
+      "poiId": "malinowy_zdroj",
+      "poi": {
+        "id": "malinowy_zdroj",
+        "name": "Malinowy Zdrój",
+        "category": "wellness",
+        "region": "Świętokrzyskie",
+        "lat": 50.360833,
+        "lng": 20.885278,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.360833%2C20.885278",
+        "tags": [
+          "spa_hotel",
+          "medical_spa",
+          "quiet",
+          "healing",
+          "adults",
+          "wellness",
+          "relax",
+          "nature"
+        ],
+        "aiSignals": {
+          "quiet_score": 0.92,
+          "nature_score": 0.74,
+          "family_score": 0.34,
+          "crowd_score": 0.18,
+          "scenic_score": 0.7,
+          "difficulty_score": 0.01,
+          "restoration_score": 0.98
+        },
+        "contextualTags": {
+          "crowded_weekends": false,
+          "quiet_offseason": true,
+          "best_for": [
+            "deep_reset",
+            "burnout_recovery",
+            "solo_retreat",
+            "healing_trip",
+            "slow_weekend"
+          ],
+          "spa_zone": true,
+          "sauna": true,
+          "adults_only_zone": true,
+          "hotel_inside": true
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Solec-Zdr%C3%B3j%2C_Hotel_Malinowy_Zdr%C3%B3j_%28HB32%29.jpg/960px-Solec-Zdr%C3%B3j%2C_Hotel_Malinowy_Zdr%C3%B3j_%28HB32%29.jpg",
+        "description": "Hotel Malinowy Zdrój anchors a modern medical-spa wing in Solec-Zdrój’s Świętokrzyskie springs valley, focused on cardiorehab, diet labs, and silence-oriented adult stays. Health-travel write-ups stress doctor-led programmes over party tourism. English-language reviews are thinner but Polish guests often note professional diagnostics, strict meal plans, and occasional dated TV-room aesthetics in standard rooms."
+      }
+    },
+    {
+      "id": "event_bukovina_seasonal_2026_05",
+      "title": "Spring Recovery Weekend",
+      "category": "seasonal",
+      "startDate": "2026-05-22",
+      "endDate": "2026-05-24",
+      "lat": 49.325182,
+      "lng": 20.094169,
+      "placeId": "bukovina_thermal_baths",
+      "sourceType": "mock_wellness_chain",
+      "tags": [
+        "spring",
+        "detox"
+      ],
+      "dynamicSignals": {
+        "popularity": 0.65
+      },
+      "poiId": "bukovina_thermal_baths",
+      "poi": {
+        "id": "bukovina_thermal_baths",
+        "name": "Termy BUKOVINA",
+        "category": "wellness",
+        "region": "Małopolskie",
+        "lat": 49.325182,
+        "lng": 20.094169,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=49.325182%2C20.094169",
+        "tags": [
+          "thermal_baths",
+          "mountains",
+          "spa",
+          "family_friendly",
+          "sauna",
+          "outdoor_pools",
+          "winter",
+          "relax"
+        ],
+        "aiSignals": {
+          "quiet_score": 0.36,
+          "nature_score": 0.84,
+          "family_score": 0.92,
+          "crowd_score": 0.86,
+          "scenic_score": 0.94,
+          "difficulty_score": 0.01,
+          "restoration_score": 0.88
+        },
+        "contextualTags": {
+          "crowded_weekends": true,
+          "quiet_offseason": false,
+          "best_for": [
+            "mountain_relax",
+            "thermal_baths",
+            "winter_trip",
+            "family_weekend",
+            "after_ski_relax"
+          ],
+          "spa_zone": true,
+          "sauna": true,
+          "adults_only_zone": false,
+          "hotel_inside": false
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Hotel_Bukovina_-_panoramio.jpg/960px-Hotel_Bukovina_-_panoramio.jpg",
+        "description": "Terma Bukovina anchors Poland’s Tatra visitors with huge outdoor geothermal lanes, après-ski steam, and hotel ski-store synergy in Bukowina Tatrzańska. Operator stats boast high spring flow rates. International guests love snow-backdrop soaking though warn of Christmas-week locker chaos, slippery decks in sub-zero thaws, and premium tab pricing at pool bars."
+      }
+    },
+    {
+      "id": "event_dr_irenis_polanica_spa_2026_05",
+      "title": "May Spa Escape — Facials & Brine Baths",
+      "category": "wellness",
+      "startDate": "2026-05-10",
+      "lat": 50.411493,
+      "lng": 16.50275,
+      "placeId": "dr_irena_eris_polanica",
+      "sourceType": "mock_wellness_chain",
+      "tags": [
+        "beauty",
+        "brine"
+      ],
+      "poiId": "dr_irena_eris_polanica",
+      "poi": {
+        "id": "dr_irena_eris_polanica",
+        "name": "Hotel SPA Dr Irena Eris Polanica-Zdrój",
+        "category": "wellness",
+        "region": "Dolnośląskie",
+        "lat": 50.411493,
+        "lng": 16.50275,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.411493%2C16.50275",
+        "tags": [
+          "luxury_spa",
+          "mountains",
+          "wellness",
+          "forest",
+          "massage",
+          "quiet",
+          "premium",
+          "relax"
+        ],
+        "aiSignals": {
+          "quiet_score": 0.84,
+          "nature_score": 0.86,
+          "family_score": 0.48,
+          "crowd_score": 0.34,
+          "scenic_score": 0.9,
+          "difficulty_score": 0.01,
+          "restoration_score": 0.97
+        },
+        "contextualTags": {
+          "crowded_weekends": false,
+          "quiet_offseason": true,
+          "best_for": [
+            "luxury_retreat",
+            "stress_relief",
+            "romantic_weekend",
+            "forest_reset",
+            "spa_escape"
+          ],
+          "spa_zone": true,
+          "sauna": true,
+          "adults_only_zone": true,
+          "hotel_inside": true
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/2013_Polanica_Zdr%C3%B3j%2C_park_zdrojowy%2C_37.jpg/960px-2013_Polanica_Zdr%C3%B3j%2C_park_zdrojowy%2C_37.jpg",
+        "description": "The Dr Irena Eris SPA Institute in Polanica-Zdrój pairs five-star cosmetic branding with indoor pools, treatment rooms, and direct access to villa-lined spa parks. Polish luxury media emphasise cosmetologist-led rituals. Guest feedback highlights polished service, breakfast variety, and post-hike massages; price/value debates appear among locals comparing newer Zakopane resorts."
+      }
+    },
+    {
+      "id": "event_wroclaw_market_2026_05",
+      "title": "Lower Silesian Artisan Market",
+      "category": "market",
+      "startDate": "2026-05-09",
+      "endDate": "2026-05-10",
+      "lat": 51.206677,
+      "lng": 16.939769,
+      "sourceUrl": "https://example.com/markets/wroclaw",
+      "sourceType": "mock_regional_tourism_board",
+      "tags": [
+        "craft",
+        "local food"
+      ],
+      "dynamicSignals": {
+        "likelyCrowded": true,
+        "popularity": 0.88
+      },
+      "placeId": "kopalnia_wroclaw_beach",
+      "poiId": "kopalnia_wroclaw_beach",
+      "poi": {
+        "id": "kopalnia_wroclaw_beach",
+        "name": "Kopalnia Wrocław",
+        "category": "beach",
+        "region": "Dolnośląskie",
+        "lat": 51.206677,
+        "lng": 16.939769,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.206677%2C16.939769",
+        "tags": [
+          "beach",
+          "wakepark",
+          "summer",
+          "near_wroclaw",
+          "water_sports",
+          "youth",
+          "cafes",
+          "family_friendly"
+        ],
+        "aiSignals": {
+          "quiet_score": 0.22,
+          "nature_score": 0.58,
+          "family_score": 0.82,
+          "crowd_score": 0.92,
+          "scenic_score": 0.68,
+          "difficulty_score": 0.02,
+          "restoration_score": 0.56
+        },
+        "contextualTags": {
+          "crowded_weekends": true,
+          "quiet_offseason": false,
+          "best_for": [
+            "summer_fun",
+            "wakeboarding",
+            "friends_trip",
+            "beach_day",
+            "active_relax"
+          ],
+          "swimming": true,
+          "water_sports": true,
+          "wild_beach": false,
+          "cafes_nearby": true
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Vratislav_reka.JPG",
+        "description": "Kopalnia (PWS \"Kopalnia\") is Wrocław’s landscaped urban beach and recreation dock on the Odra corridor—import sand, bars, wake lines, and event stages repurposing a former industrial river island vibe. City leisure press emphasises transit access. Patrons praise city sunsets and cocktails yet vent about loud weekend events, entry lines, and muddy grass after storms—check the club calendar."
+      }
+    },
+    {
+      "id": "event_sniezka_trail_race_2026_05",
+      "title": "Summit Trail Challenge",
+      "category": "sport",
+      "startDate": "2026-05-17",
+      "lat": 50.736033,
+      "lng": 15.739608,
+      "placeId": "sniezka",
+      "sourceType": "mock_regional_tourism_board",
+      "tags": [
+        "trail",
+        "mountain"
+      ],
+      "poiId": "sniezka",
+      "poi": {
+        "id": "sniezka",
+        "name": "Śnieżka",
+        "category": "mountain",
+        "region": "Karkonosze",
+        "lat": 50.736033,
+        "lng": 15.739608,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.736033%2C15.739608",
+        "tags": [
+          "mountains",
+          "alpine",
+          "panoramic_views",
+          "iconic_peak",
+          "windy",
+          "tourist_hotspot",
+          "hiking",
+          "sudetes",
+          "high_altitude"
+        ],
+        "aiSignals": {
+          "quiet_score": 0.2,
+          "nature_score": 0.94,
+          "family_score": 0.58,
+          "crowd_score": 0.95,
+          "scenic_score": 0.99,
+          "difficulty_score": 0.72,
+          "restoration_score": 0.63
+        },
+        "contextualTags": {
+          "crowded_weekends": true,
+          "quiet_offseason": false,
+          "best_for": [
+            "iconic_hike",
+            "epic_views",
+            "sport_hiking",
+            "tourist_experience",
+            "mountain_photography"
+          ]
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/%C5%9Anie%C5%BCka_%28Sn%C4%9B%C5%BEka%2C_Schneekoppe%29_in_winter_2020%2C_Karkonosze_mountains_03.jpg/960px-%C5%9Anie%C5%BCka_%28Sn%C4%9B%C5%BEka%2C_Schneekoppe%29_in_winter_2020%2C_Karkonosze_mountains_03.jpg",
+        "description": "At 1,603 m, Śnieżka is the highest peak of the Sudetes and the Czech–Polish border ridge; the summit hosts a distinctive chapel and café and can be reached by hiking trails or the Polish Kopa cable car in season. Polish and Czech national park pages stress sudden weather shifts and strong winds near the top. Visitors routinely describe epic views yet also queues, wind chill, and crowding on peak summer and winter days—worth planning an early start or weekday visit."
+      }
+    },
+    {
+      "id": "event_jezioro_bystrzyckie_food_2026_05",
+      "title": "Lakeside Food Truck Round-up",
+      "category": "food",
+      "startDate": "2026-05-08",
+      "endDate": "2026-05-08",
+      "lat": 50.772,
+      "lng": 16.4085,
+      "placeId": "jezioro_bystrzyckie",
+      "sourceType": "mock_regional_tourism_board",
+      "tags": [
+        "food truck",
+        "sunset"
+      ],
+      "dynamicSignals": {
+        "familyFriendly": true
+      },
+      "poiId": "jezioro_bystrzyckie",
+      "poi": {
+        "id": "jezioro_bystrzyckie",
+        "name": "Jezioro Bystrzyckie",
+        "category": "lake",
+        "region": "Dolnośląskie",
+        "lat": 50.772,
+        "lng": 16.4085,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.772%2C16.4085",
+        "tags": [
+          "lake",
+          "mountains",
+          "forest",
+          "kayaking",
+          "family_friendly",
+          "scenic",
+          "dam",
+          "nature",
+          "relax"
+        ],
+        "aiSignals": {
+          "quiet_score": 0.72,
+          "nature_score": 0.9,
+          "family_score": 0.82,
+          "crowd_score": 0.48,
+          "scenic_score": 0.91,
+          "difficulty_score": 0.08,
+          "restoration_score": 0.92
+        },
+        "contextualTags": {
+          "crowded_weekends": true,
+          "quiet_offseason": true,
+          "best_for": [
+            "lake_relax",
+            "kayaking",
+            "nature_reset",
+            "family_trip",
+            "slow_weekend"
+          ],
+          "swimming": true,
+          "water_sports": true,
+          "wild_beach": false,
+          "cafes_nearby": true
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Jezioro_Bystrzyckie_%28woj._dolno%C5%9Bl%C4%85skie%29.jpg/960px-Jezioro_Bystrzyckie_%28woj._dolno%C5%9Bl%C4%85skie%29.jpg",
+        "description": "This dam reservoir beneath Grodziec Castle threads through forested Góry Kamienne valleys, supporting kayaking, sailing schools, and lakeside cycling. Polish Water Management briefs describe hydro history and leisure zoning. Summertime Google posts often praise clear mountain water and SUP-friendly bays, while warning about gusty wind on the main fetch and busy parking at public beaches."
+      }
+    },
+    {
+      "id": "event_energylandia_family_2026_05",
+      "title": "Family Festival — Parades & Fireworks",
+      "category": "family",
+      "startDate": "2026-05-30",
+      "endDate": "2026-05-31",
+      "lat": 49.999396,
+      "lng": 19.409816,
+      "placeId": "energylandia",
+      "sourceType": "mock_regional_tourism_board",
+      "tags": [
+        "theme park",
+        "evening"
+      ],
+      "dynamicSignals": {
+        "familyFriendly": true,
+        "likelyCrowded": true
+      },
+      "poiId": "energylandia",
+      "poi": {
+        "id": "energylandia",
+        "name": "Energylandia",
+        "category": "active_leisure",
+        "region": "Małopolskie",
+        "lat": 49.999396,
+        "lng": 19.409816,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=49.999396%2C19.409816",
+        "tags": [
+          "amusement_park",
+          "rollercoasters",
+          "family_friendly",
+          "extreme",
+          "water_park",
+          "kids",
+          "adrenaline",
+          "theme_park"
+        ],
+        "aiSignals": {
+          "quiet_score": 0.08,
+          "nature_score": 0.22,
+          "family_score": 0.96,
+          "crowd_score": 0.98,
+          "scenic_score": 0.66,
+          "difficulty_score": 0.18,
+          "restoration_score": 0.48
+        },
+        "contextualTags": {
+          "crowded_weekends": true,
+          "quiet_offseason": false,
+          "best_for": [
+            "family_fun",
+            "adrenaline",
+            "teenagers",
+            "summer_trip",
+            "friends_group"
+          ],
+          "indoor_option": false,
+          "weather_dependent": true,
+          "kids_friendly": true,
+          "extreme_level": 0.92
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Energylandia_-_Entrance_%282018%29.jpg/960px-Energylandia_-_Entrance_%282018%29.jpg",
+        "description": "Poland’s largest amusement resort stacks Hyperion-class coasters, themed zones, and the Aqualantis water park an hour from Kraków. The operator publishes height restrictions and Fast Pass tiers openly. Guest reviews cluster around \"worth a full day\" thrill praise versus complaints on peak-season queue times, scattered food pricing, and heat on asphalt plazas—hydration and show schedule planning help."
+      }
+    },
+    {
+      "id": "event_moszna_romantic_2026_05",
+      "title": "Palace Gardens Spring Fair",
+      "category": "festival",
+      "startDate": "2026-05-12",
+      "endDate": "2026-05-13",
+      "lat": 50.440788,
+      "lng": 17.767552,
+      "placeId": "moszna_castle",
+      "sourceType": "mock_regional_tourism_board",
+      "tags": [
+        "gardens",
+        "flowers"
+      ],
+      "poiId": "moszna_castle",
+      "poi": {
+        "id": "moszna_castle",
+        "name": "Moszna Castle",
+        "category": "castle",
+        "region": "Opolskie",
+        "lat": 50.440788,
+        "lng": 17.767552,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.440788%2C17.767552",
+        "tags": [
+          "castle",
+          "fairytale",
+          "palace",
+          "gardens",
+          "hotel",
+          "photogenic",
+          "romantic",
+          "family_friendly"
+        ],
+        "aiSignals": {
+          "quiet_score": 0.4,
+          "nature_score": 0.7,
+          "family_score": 0.9,
+          "crowd_score": 0.82,
+          "scenic_score": 0.99,
+          "difficulty_score": 0.08,
+          "restoration_score": 0.9
+        },
+        "contextualTags": {
+          "crowded_weekends": true,
+          "quiet_offseason": false,
+          "best_for": [
+            "romantic_trip",
+            "fairytale_experience",
+            "family_walk",
+            "photography",
+            "weekend_escape"
+          ],
+          "fairytale_score": 1,
+          "history_score": 0.76,
+          "hotel_inside": true,
+          "ruins": false,
+          "lake_nearby": false,
+          "undergrounds": false
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Moszna_zamek3.jpg",
+        "description": "Moszna Castle near Opole is famed for Romantic spires, palm-house greenrooms, and large manicured grounds. The estate promotes hotel stays, weddings, and casual garden walks. Public reviews swing between \"Disney-like\" enthusiasm for architecture and photography and practical complaints about parking bottlenecks, partial interior closures, or crowded holiday Sunday queues."
+      }
+    }
+  ]
+}

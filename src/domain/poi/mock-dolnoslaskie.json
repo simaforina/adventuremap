@@ -1,0 +1,666 @@
+[
+  {
+    "id": "ds-1",
+    "name": "Szczeliniec Wielki",
+    "category": "nature",
+    "lat": 50.483,
+    "lng": 16.353,
+    "tags": [
+      "weekend",
+      "outdoor"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 1,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    },
+    "seasonality": {
+      "months": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "note": "Best in summer"
+    },
+    "dynamicData": {
+      "weather": "Partly cloudy, 18°C"
+    }
+  },
+  {
+    "id": "ds-2",
+    "name": "Błędne Skały",
+    "category": "culture",
+    "lat": 50.489,
+    "lng": 16.344,
+    "tags": [
+      "kids",
+      "easy"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 2,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    }
+  },
+  {
+    "id": "ds-3",
+    "name": "Zamek Książ",
+    "category": "active",
+    "lat": 50.844,
+    "lng": 16.291,
+    "tags": [
+      "quiet",
+      "photo"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 3,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    },
+    "dynamicData": {
+      "weather": "Partly cloudy, 18°C"
+    }
+  },
+  {
+    "id": "ds-4",
+    "name": "Park Gór Stołowych",
+    "category": "food",
+    "lat": 50.47,
+    "lng": 16.348,
+    "tags": [
+      "weekend",
+      "outdoor"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 4,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    }
+  },
+  {
+    "id": "ds-5",
+    "name": "Karpacz — Wang",
+    "category": "wellness",
+    "lat": 50.776,
+    "lng": 15.737,
+    "tags": [
+      "kids",
+      "easy"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 5,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    },
+    "seasonality": {
+      "months": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "note": "Best in summer"
+    },
+    "dynamicData": {
+      "weather": "Partly cloudy, 18°C"
+    }
+  },
+  {
+    "id": "ds-6",
+    "name": "Szklarska Poręba",
+    "category": "family",
+    "lat": 50.826,
+    "lng": 15.523,
+    "tags": [
+      "quiet",
+      "photo"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 1,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    }
+  },
+  {
+    "id": "ds-7",
+    "name": "Śnieżne Kotły trail",
+    "category": "nature",
+    "lat": 50.748,
+    "lng": 15.736,
+    "tags": [
+      "weekend",
+      "outdoor"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 2,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    },
+    "dynamicData": {
+      "weather": "Partly cloudy, 18°C"
+    }
+  },
+  {
+    "id": "ds-8",
+    "name": "Wodospad Szklarki",
+    "category": "culture",
+    "lat": 50.82,
+    "lng": 15.526,
+    "tags": [
+      "kids",
+      "easy"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 3,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    }
+  },
+  {
+    "id": "ds-9",
+    "name": "Lądek-Zdrój",
+    "category": "active",
+    "lat": 50.344,
+    "lng": 16.879,
+    "tags": [
+      "quiet",
+      "photo"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 4,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    },
+    "seasonality": {
+      "months": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "note": "Best in summer"
+    },
+    "dynamicData": {
+      "weather": "Partly cloudy, 18°C"
+    }
+  },
+  {
+    "id": "ds-10",
+    "name": "Polanica-Zdrój",
+    "category": "food",
+    "lat": 50.404,
+    "lng": 16.512,
+    "tags": [
+      "weekend",
+      "outdoor"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 5,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    }
+  },
+  {
+    "id": "ds-11",
+    "name": "Kłodzko fortress",
+    "category": "wellness",
+    "lat": 50.437,
+    "lng": 16.659,
+    "tags": [
+      "kids",
+      "easy"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 1,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    },
+    "dynamicData": {
+      "weather": "Partly cloudy, 18°C"
+    }
+  },
+  {
+    "id": "ds-12",
+    "name": "Bardo sanctuary",
+    "category": "family",
+    "lat": 50.005,
+    "lng": 16.739,
+    "tags": [
+      "quiet",
+      "photo"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 2,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    }
+  },
+  {
+    "id": "ds-13",
+    "name": "Złoty Stok mine",
+    "category": "nature",
+    "lat": 50.444,
+    "lng": 16.876,
+    "tags": [
+      "weekend",
+      "outdoor"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 3,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    },
+    "seasonality": {
+      "months": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "note": "Best in summer"
+    },
+    "dynamicData": {
+      "weather": "Partly cloudy, 18°C"
+    }
+  },
+  {
+    "id": "ds-14",
+    "name": "Kudowa kaplica czaszek",
+    "category": "culture",
+    "lat": 50.443,
+    "lng": 16.245,
+    "tags": [
+      "kids",
+      "easy"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 4,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    }
+  },
+  {
+    "id": "ds-15",
+    "name": "Paczków walls",
+    "category": "active",
+    "lat": 50.464,
+    "lng": 17.006,
+    "tags": [
+      "quiet",
+      "photo"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 5,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    },
+    "dynamicData": {
+      "weather": "Partly cloudy, 18°C"
+    }
+  },
+  {
+    "id": "ds-16",
+    "name": "Otmuchów lake",
+    "category": "food",
+    "lat": 50.464,
+    "lng": 17.273,
+    "tags": [
+      "weekend",
+      "outdoor"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 1,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    }
+  },
+  {
+    "id": "ds-17",
+    "name": "Nysa market square",
+    "category": "wellness",
+    "lat": 50.474,
+    "lng": 17.334,
+    "tags": [
+      "kids",
+      "easy"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 2,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    },
+    "seasonality": {
+      "months": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "note": "Best in summer"
+    },
+    "dynamicData": {
+      "weather": "Partly cloudy, 18°C"
+    }
+  },
+  {
+    "id": "ds-18",
+    "name": "Wrocław Rynek",
+    "category": "family",
+    "lat": 51.1097,
+    "lng": 17.0322,
+    "tags": [
+      "quiet",
+      "photo"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 3,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    }
+  },
+  {
+    "id": "ds-19",
+    "name": "Hala Stulecia",
+    "category": "nature",
+    "lat": 51.1068,
+    "lng": 17.0773,
+    "tags": [
+      "weekend",
+      "outdoor"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 4,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    },
+    "dynamicData": {
+      "weather": "Partly cloudy, 18°C"
+    }
+  },
+  {
+    "id": "ds-20",
+    "name": "Ostrów Tumski",
+    "category": "culture",
+    "lat": 51.1145,
+    "lng": 17.0464,
+    "tags": [
+      "kids",
+      "easy"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 5,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    }
+  },
+  {
+    "id": "ds-21",
+    "name": "Hydropolis Wrocław",
+    "category": "active",
+    "lat": 51.1043,
+    "lng": 17.0168,
+    "tags": [
+      "quiet",
+      "photo"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 1,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    },
+    "seasonality": {
+      "months": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "note": "Best in summer"
+    },
+    "dynamicData": {
+      "weather": "Partly cloudy, 18°C"
+    }
+  },
+  {
+    "id": "ds-22",
+    "name": "ZOO Wrocław",
+    "category": "food",
+    "lat": 51.1042,
+    "lng": 17.0743,
+    "tags": [
+      "weekend",
+      "outdoor"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 2,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    }
+  },
+  {
+    "id": "ds-23",
+    "name": "Ślęża summit",
+    "category": "wellness",
+    "lat": 50.8686,
+    "lng": 16.7147,
+    "tags": [
+      "kids",
+      "easy"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 3,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    },
+    "dynamicData": {
+      "weather": "Partly cloudy, 18°C"
+    }
+  },
+  {
+    "id": "ds-24",
+    "name": "Milicz ponds",
+    "category": "family",
+    "lat": 51.5277,
+    "lng": 17.2727,
+    "tags": [
+      "quiet",
+      "photo"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 4,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    }
+  },
+  {
+    "id": "ds-25",
+    "name": "Bolesławiec pottery",
+    "category": "nature",
+    "lat": 51.2656,
+    "lng": 15.5657,
+    "tags": [
+      "weekend",
+      "outdoor"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 5,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    },
+    "seasonality": {
+      "months": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "note": "Best in summer"
+    },
+    "dynamicData": {
+      "weather": "Partly cloudy, 18°C"
+    }
+  },
+  {
+    "id": "ds-26",
+    "name": "Lubiąż abbey",
+    "category": "culture",
+    "lat": 51.273,
+    "lng": 16.202,
+    "tags": [
+      "kids",
+      "easy"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 1,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    }
+  },
+  {
+    "id": "ds-27",
+    "name": "Legnickie Pole",
+    "category": "active",
+    "lat": 51.146,
+    "lng": 16.239,
+    "tags": [
+      "quiet",
+      "photo"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 2,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    },
+    "dynamicData": {
+      "weather": "Partly cloudy, 18°C"
+    }
+  },
+  {
+    "id": "ds-28",
+    "name": "Jelenia Góra old town",
+    "category": "food",
+    "lat": 50.9034,
+    "lng": 15.7344,
+    "tags": [
+      "weekend",
+      "outdoor"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 3,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    }
+  },
+  {
+    "id": "ds-29",
+    "name": "Wałbrzych palm house",
+    "category": "wellness",
+    "lat": 50.7714,
+    "lng": 16.2844,
+    "tags": [
+      "kids",
+      "easy"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 4,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    },
+    "seasonality": {
+      "months": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "note": "Best in summer"
+    },
+    "dynamicData": {
+      "weather": "Partly cloudy, 18°C"
+    }
+  },
+  {
+    "id": "ds-30",
+    "name": "Duszniki paper mill",
+    "category": "family",
+    "lat": 50.403,
+    "lng": 16.391,
+    "tags": [
+      "quiet",
+      "photo"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 5,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    }
+  },
+  {
+    "id": "ds-31",
+    "name": "Złotoryja gold museum",
+    "category": "nature",
+    "lat": 51.126,
+    "lng": 15.919,
+    "tags": [
+      "weekend",
+      "outdoor"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 1,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    },
+    "dynamicData": {
+      "weather": "Partly cloudy, 18°C"
+    }
+  },
+  {
+    "id": "ds-32",
+    "name": "Głuszyca Osówka",
+    "category": "culture",
+    "lat": 50.688,
+    "lng": 16.066,
+    "tags": [
+      "kids",
+      "easy"
+    ],
+    "voivodeshipId": "dolnoslaskie",
+    "popularity": 2,
+    "metadata": {
+      "description": "Mock place for MVP.",
+      "website": "https://example.org"
+    }
+  }
+]

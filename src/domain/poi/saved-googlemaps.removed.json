@@ -1,0 +1,542 @@
+[
+  {
+    "index": 1,
+    "reason": "not_in_poland",
+    "name": "Нет данных о местоположении.",
+    "country_code": null,
+    "lat": 0,
+    "lng": 0,
+    "address": null
+  },
+  {
+    "index": 3,
+    "reason": "not_touristic",
+    "name": "Dr. Gary Tanchak - Wrocław Chiropractic/Chiropraktyka",
+    "country_code": "PL",
+    "lat": 51.0849858,
+    "lng": 17.0118001,
+    "address": "Powstańców Śląskich 162/U3, 53-331 Wrocław, Польша"
+  },
+  {
+    "index": 6,
+    "reason": "not_in_poland",
+    "name": "Marheineke Markthalle",
+    "country_code": "DE",
+    "lat": 52.4892097,
+    "lng": 13.3944035,
+    "address": "Marheinekepl. 15, 10961 Berlin, Германия"
+  },
+  {
+    "index": 12,
+    "reason": "not_touristic",
+    "name": "SOLLEIM 설레임 - Arkady",
+    "country_code": "PL",
+    "lat": 51.1001557,
+    "lng": 17.0271802,
+    "address": "Powstańców Śląskich 5, 55-333 Wrocław, Польша"
+  },
+  {
+    "index": 13,
+    "reason": "not_in_poland",
+    "name": "Нет данных о местоположении.",
+    "country_code": null,
+    "lat": 0,
+    "lng": 0,
+    "address": null
+  },
+  {
+    "index": 14,
+    "reason": "not_in_poland",
+    "name": "Public Bathroom",
+    "country_code": "HR",
+    "lat": 45.1531376,
+    "lng": 13.6005018,
+    "address": "Montraker bb, 52450, Vrsar, Хорватия"
+  },
+  {
+    "index": 16,
+    "reason": "not_in_poland",
+    "name": "Skalní město Ostaš",
+    "country_code": "CZ",
+    "lat": 50.5587925,
+    "lng": 16.2073889,
+    "address": "549 55 Žďár nad Metují, Чехия"
+  },
+  {
+    "index": 19,
+    "reason": "not_in_poland",
+    "name": "Rychleby Trails",
+    "country_code": "CZ",
+    "lat": 50.3017499,
+    "lng": 17.1582077,
+    "address": "Černá Voda 193, 790 54 Černá Voda, Чехия"
+  },
+  {
+    "index": 21,
+    "reason": "not_in_poland",
+    "name": "La Flor Negra",
+    "country_code": "ES",
+    "lat": 36.7222231,
+    "lng": -4.421985,
+    "address": "C. Sta. Lucía, 10, Distrito Centro, 29008 Málaga, Испания"
+  },
+  {
+    "index": 22,
+    "reason": "not_in_poland",
+    "name": "Julieta",
+    "country_code": "ES",
+    "lat": 36.722011,
+    "lng": -4.42178,
+    "address": "C. Sta. Lucía, 9, Distrito Centro, 29008 Málaga, Испания"
+  },
+  {
+    "index": 23,
+    "reason": "not_in_poland",
+    "name": "Centre Pompidou Málaga",
+    "country_code": "ES",
+    "lat": 36.7188223,
+    "lng": -4.4126341,
+    "address": "Pje. del Dr. Carrillo Casaux, s/n, Distrito Centro, 29016 Málaga, Испания"
+  },
+  {
+    "index": 24,
+    "reason": "not_in_poland",
+    "name": "Museo Automovilístico de Málaga",
+    "country_code": "ES",
+    "lat": 36.6996049,
+    "lng": -4.4386482,
+    "address": "Av de Sor Teresa Prat, 15, Carretera de Cádiz, 29003 Málaga, Испания"
+  },
+  {
+    "index": 25,
+    "reason": "not_in_poland",
+    "name": "Paella Bar Boqueria",
+    "country_code": "ES",
+    "lat": 41.3814157,
+    "lng": 2.1719664,
+    "address": "Mercat de la Boqueria Pòrtics de la Boqueria, Locals 6-7, 08001 Barcelona, Испания"
+  },
+  {
+    "index": 26,
+    "reason": "not_in_poland",
+    "name": "Музей \"Каталония в миниатюре\"",
+    "country_code": "ES",
+    "lat": 41.3591537,
+    "lng": 1.9859967,
+    "address": "Can Balasch de Baix, s/n, 08629 Torrelles de Llobregat, Barcelona, Испания"
+  },
+  {
+    "index": 27,
+    "reason": "not_in_poland",
+    "name": "Нет данных о местоположении.",
+    "country_code": null,
+    "lat": 0,
+    "lng": 0,
+    "address": null
+  },
+  {
+    "index": 28,
+    "reason": "not_in_poland",
+    "name": "Монсеррат",
+    "country_code": "ES",
+    "lat": 41.5933378,
+    "lng": 1.8376246,
+    "address": "Montserrat, 08199 Montserrat, Barcelona, Испания"
+  },
+  {
+    "index": 29,
+    "reason": "not_in_poland",
+    "name": "Aparcament de l'Alzina del Sal·lari",
+    "country_code": "ES",
+    "lat": 41.6534661,
+    "lng": 1.9771128,
+    "address": "08278 Mura, Barcelona, Испания"
+  },
+  {
+    "index": 30,
+    "reason": "not_in_poland",
+    "name": "El Corte Inglés Diagonal",
+    "country_code": "ES",
+    "lat": 41.3873281,
+    "lng": 2.1276958,
+    "address": "617-619, Av. Diagonal, Les Corts, 08028 Barcelona, Испания"
+  },
+  {
+    "index": 31,
+    "reason": "not_in_poland",
+    "name": "Parking B:SM Travessera de Dalt – Park Güell",
+    "country_code": "ES",
+    "lat": 41.4091796,
+    "lng": 2.1535248,
+    "address": "Trav. de Dalt, 51, Gràcia, 08024 Barcelona, Испания"
+  },
+  {
+    "index": 32,
+    "reason": "not_in_poland",
+    "name": "Нет данных о местоположении.",
+    "country_code": null,
+    "lat": 0,
+    "lng": 0,
+    "address": null
+  },
+  {
+    "index": 33,
+    "reason": "not_in_poland",
+    "name": "Нет данных о местоположении.",
+    "country_code": null,
+    "lat": 0,
+    "lng": 0,
+    "address": null
+  },
+  {
+    "index": 35,
+    "reason": "not_in_poland",
+    "name": "Le Mistral",
+    "country_code": "FR",
+    "lat": 48.8572039,
+    "lng": 2.3477718,
+    "address": "2 Pl. du Châtelet, 75004 Paris, Франция"
+  },
+  {
+    "index": 37,
+    "reason": "not_in_poland",
+    "name": "Нет данных о местоположении.",
+    "country_code": null,
+    "lat": 0,
+    "lng": 0,
+    "address": null
+  },
+  {
+    "index": 43,
+    "reason": "not_in_poland",
+    "name": "Rosehill Foodpark Deutsch-Wagram",
+    "country_code": "AT",
+    "lat": 48.3112265,
+    "lng": 16.5151262,
+    "address": "Wiener Außenring Schnellstraße S1, 2232 Deutsch-Wagram, Австрия"
+  },
+  {
+    "index": 44,
+    "reason": "not_in_poland",
+    "name": "Bar Berita",
+    "country_code": "IT",
+    "lat": 45.199166,
+    "lng": 12.3005383,
+    "address": "Viale Cristoforo Colombo, 101, 30015 Chioggia VE, Италия"
+  },
+  {
+    "index": 45,
+    "reason": "not_in_poland",
+    "name": "Rustichello S N C Di Bellemo Fabio C",
+    "country_code": "IT",
+    "lat": 45.2020598,
+    "lng": 12.2984343,
+    "address": "Viale Cristoforo Colombo, 216, 30015 Chioggia VE, Италия"
+  },
+  {
+    "index": 46,
+    "reason": "not_in_poland",
+    "name": "Pizzeria Fuoco Antico Chioggia",
+    "country_code": null,
+    "lat": 45.2028536,
+    "lng": 12.2868984,
+    "address": "Str. Madonna Marina, 362, 30015 Chioggia VE, Италия"
+  },
+  {
+    "index": 47,
+    "reason": "not_in_poland",
+    "name": "Do Spaghi",
+    "country_code": "IT",
+    "lat": 45.1982082,
+    "lng": 12.2864186,
+    "address": "Via Tiglio, 98, 30015 Chioggia VE, Италия"
+  },
+  {
+    "index": 48,
+    "reason": "not_in_poland",
+    "name": "Plage 12",
+    "country_code": null,
+    "lat": 43.5482774,
+    "lng": 7.0107683,
+    "address": "Bd Jean Hibert, 06400 Cannes, Франция"
+  },
+  {
+    "index": 49,
+    "reason": "not_in_poland",
+    "name": "Eschengarten",
+    "country_code": "DE",
+    "lat": 48.1992481,
+    "lng": 11.5545747,
+    "address": "Bezirkssportanlage Lerchenau, Ebereschenstraße 17, 80935 München, Германия"
+  },
+  {
+    "index": 50,
+    "reason": "not_in_poland",
+    "name": "I Giardini di Villa Melzi",
+    "country_code": "IT",
+    "lat": 45.9797344,
+    "lng": 9.2539943,
+    "address": "Via Lungo Lario Manzoni, 22021 Bellagio CO, Италия"
+  },
+  {
+    "index": 51,
+    "reason": "not_in_poland",
+    "name": "Нет данных о местоположении.",
+    "country_code": null,
+    "lat": 0,
+    "lng": 0,
+    "address": null
+  },
+  {
+    "index": 52,
+    "reason": "not_in_poland",
+    "name": "Panoramica Bardolino",
+    "country_code": "IT",
+    "lat": 45.560596,
+    "lng": 10.741296,
+    "address": "Str. Belvedere, 1, 37011 Bardolino VR, Италия"
+  },
+  {
+    "index": 53,
+    "reason": "not_in_poland",
+    "name": "Az. Agr. Corte Capitani",
+    "country_code": "IT",
+    "lat": 45.5583906,
+    "lng": 10.7414766,
+    "address": "Località Capitani di Sotto, 1, 37011 Bardolino VR, Италия"
+  },
+  {
+    "index": 54,
+    "reason": "not_in_poland",
+    "name": "Azienda Agricola Cà Bottura",
+    "country_code": "IT",
+    "lat": 45.5666322,
+    "lng": 10.7330763,
+    "address": "Via San Colombano, Loc. Cà Bottura, 51, 37011 Bardolino VR, Италия"
+  },
+  {
+    "index": 55,
+    "reason": "not_in_poland",
+    "name": "Dpiù Supermercato Garda",
+    "country_code": "IT",
+    "lat": 45.5760819,
+    "lng": 10.7157495,
+    "address": "Via C. Preite, 21, 37016 Garda VR, Италия"
+  },
+  {
+    "index": 56,
+    "reason": "not_in_poland",
+    "name": "Spiaggia La Cavalla Garda",
+    "country_code": null,
+    "lat": 45.5682983,
+    "lng": 10.7086877,
+    "address": "37016 Garda, Province of Verona, Италия"
+  },
+  {
+    "index": 57,
+    "reason": "not_in_poland",
+    "name": "Spiaggia Punta Cornicello",
+    "country_code": "IT",
+    "lat": 45.5494132,
+    "lng": 10.715079,
+    "address": "37011 Bardolino, Province of Verona, Италия"
+  },
+  {
+    "index": 58,
+    "reason": "not_in_poland",
+    "name": "Public Parking",
+    "country_code": "IT",
+    "lat": 45.5539834,
+    "lng": 10.7184203,
+    "address": "37011 Bardolino, Province of Verona, Италия"
+  },
+  {
+    "index": 59,
+    "reason": "not_in_poland",
+    "name": "Pizzeria Ristorante Via Vai",
+    "country_code": "IT",
+    "lat": 45.562114,
+    "lng": 10.714433,
+    "address": "Via Gardesana dell'Acqua, 27, 37011 Bardolino VR, Италия"
+  },
+  {
+    "index": 60,
+    "reason": "not_in_poland",
+    "name": "Zum Brünnstein",
+    "country_code": "DE",
+    "lat": 48.1293773,
+    "lng": 11.6052373,
+    "address": "Elsässer Str. 36, 81667 München, Германия"
+  },
+  {
+    "index": 61,
+    "reason": "not_in_poland",
+    "name": "Zum Dürnbräu",
+    "country_code": "DE",
+    "lat": 48.1362726,
+    "lng": 11.5801119,
+    "address": "Dürnbräugasse 2, 80331 München, Германия"
+  },
+  {
+    "index": 62,
+    "reason": "not_in_poland",
+    "name": "Ratskeller München",
+    "country_code": "DE",
+    "lat": 48.137397,
+    "lng": 11.5760462,
+    "address": "Marienplatz 8, 80331 München, Германия"
+  },
+  {
+    "index": 63,
+    "reason": "not_in_poland",
+    "name": "Bratwurstherzl",
+    "country_code": "DE",
+    "lat": 48.1354284,
+    "lng": 11.5774833,
+    "address": "Dreifaltigkeitspl. 1, 80331 München, Германия"
+  },
+  {
+    "index": 64,
+    "reason": "not_in_poland",
+    "name": "Trachtenvogl",
+    "country_code": "DE",
+    "lat": 48.129162,
+    "lng": 11.5757801,
+    "address": "Reichenbachstraße 47, 80469 München, Германия"
+  },
+  {
+    "index": 65,
+    "reason": "not_in_poland",
+    "name": "Нет данных о местоположении.",
+    "country_code": null,
+    "lat": 0,
+    "lng": 0,
+    "address": null
+  },
+  {
+    "index": 66,
+    "reason": "not_in_poland",
+    "name": "Cervara Abbey",
+    "country_code": "IT",
+    "lat": 44.3135551,
+    "lng": 9.2129139,
+    "address": "Via Cervara, 10, 16038 Santa Margherita Ligure GE, Италия"
+  },
+  {
+    "index": 67,
+    "reason": "not_in_poland",
+    "name": "Baia di Paraggi",
+    "country_code": "IT",
+    "lat": 44.3112001,
+    "lng": 9.2089757,
+    "address": "Strada Provinciale 227 di Portofino, 16038 Paraggi GE, Италия"
+  },
+  {
+    "index": 68,
+    "reason": "not_in_poland",
+    "name": "Baia Cannone",
+    "country_code": "IT",
+    "lat": 44.3050935,
+    "lng": 9.2118571,
+    "address": "Via Duca degli Abruzzi, 54, 16034 Portofino GE, Италия"
+  },
+  {
+    "index": 69,
+    "reason": "not_in_poland",
+    "name": "Нет данных о местоположении.",
+    "country_code": null,
+    "lat": 0,
+    "lng": 0,
+    "address": null
+  },
+  {
+    "index": 71,
+    "reason": "not_in_poland",
+    "name": "Нет данных о местоположении.",
+    "country_code": null,
+    "lat": 0,
+    "lng": 0,
+    "address": null
+  },
+  {
+    "index": 72,
+    "reason": "not_in_poland",
+    "name": "Sky Bridge 721 - Dolní Morava",
+    "country_code": "CZ",
+    "lat": 50.151286,
+    "lng": 16.8329225,
+    "address": "Velká Morava 46, 561 69 Dolní Morava-Králíky, Чехия"
+  },
+  {
+    "index": 75,
+    "reason": "not_in_poland",
+    "name": "Нет данных о местоположении.",
+    "country_code": null,
+    "lat": 0,
+    "lng": 0,
+    "address": null
+  },
+  {
+    "index": 76,
+    "reason": "not_in_poland",
+    "name": "Нет данных о местоположении.",
+    "country_code": null,
+    "lat": 0,
+    "lng": 0,
+    "address": null
+  },
+  {
+    "index": 2,
+    "reason": "not_touristic",
+    "name": "Cindy Vintage",
+    "country_code": "PL",
+    "lat": 51.1177124,
+    "lng": 17.0321686,
+    "address": "Pomorska 15, 50-215 Wrocław, Польша"
+  },
+  {
+    "index": 7,
+    "reason": "not_touristic",
+    "name": "BRO Pizza",
+    "country_code": "PL",
+    "lat": 51.0931446,
+    "lng": 17.0215603,
+    "address": "Wielka 2C, 53-339 Wrocław, Польша"
+  },
+  {
+    "index": 9,
+    "reason": "not_touristic",
+    "name": "Outdoor gym",
+    "country_code": "PL",
+    "lat": 51.0845938,
+    "lng": 16.9770072,
+    "address": "Wrocław, Польша"
+  },
+  {
+    "index": 17,
+    "reason": "not_touristic",
+    "name": "Parking - morsowanie",
+    "country_code": "PL",
+    "lat": 54.4254945,
+    "lng": 18.5935989,
+    "address": "Jelitkowska 9A, 80-341 Gdańsk, Польша"
+  },
+  {
+    "index": 18,
+    "reason": "not_touristic",
+    "name": "Chude Ciacho Wrocław",
+    "country_code": "PL",
+    "lat": 51.1120281,
+    "lng": 17.0548187,
+    "address": "Benedykta Polaka 14b, 50-379 Wrocław, Польша"
+  },
+  {
+    "index": 74,
+    "reason": "not_touristic",
+    "name": "AlfaPlus Extramural high school",
+    "country_code": "PL",
+    "lat": 51.1188055,
+    "lng": 17.0130605,
+    "address": "Młodych Techników 58, 53-645 Wrocław, Польша"
+  }
+]

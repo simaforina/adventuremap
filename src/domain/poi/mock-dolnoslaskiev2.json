@@ -1,0 +1,1778 @@
+[
+    {
+        "id": "sleza",
+        "name": "Ślęża",
+        "category": "mountain",
+        "region": "Dolnośląskie",
+        "lat": 50.864088,
+        "lng": 16.707496,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.864088%2C16.707496",
+        "tags": [
+            "mountains",
+            "forest",
+            "nature",
+            "panoramic_views",
+            "hiking",
+            "family_friendly",
+            "spiritual_place",
+            "half_day_trip",
+            "near_wroclaw"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.52,
+            "nature_score": 0.88,
+            "family_score": 0.78,
+            "crowd_score": 0.72,
+            "scenic_score": 0.74,
+            "difficulty_score": 0.52,
+            "restoration_score": 0.82
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": true,
+            "best_for": [
+                "half_day_trip",
+                "forest_reset",
+                "beginner_hiking",
+                "family_hike",
+                "solo_reflection"
+            ]
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Masyw_%C5%9Al%C4%99%C5%BCy.jpg",
+        "description": "Ślęża is an isolated granite massif south-east of Wrocław, crowned with a historic church and viewing points over the Wrocław plain. Independent travel guides and protected-area materials highlight its mix of hiking trails, Sudeten flora, and long human/spiritual history. Public Google Maps feedback often praises the summit panorama and easy access from the city, while noting that popular routes can feel busy on summer weekends and parking timing matters."
+    },
+    {
+        "id": "sniezka",
+        "name": "Śnieżka",
+        "category": "mountain",
+        "region": "Karkonosze",
+        "lat": 50.736033,
+        "lng": 15.739608,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.736033%2C15.739608",
+        "tags": [
+            "mountains",
+            "alpine",
+            "panoramic_views",
+            "iconic_peak",
+            "windy",
+            "tourist_hotspot",
+            "hiking",
+            "sudetes",
+            "high_altitude"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.2,
+            "nature_score": 0.94,
+            "family_score": 0.58,
+            "crowd_score": 0.95,
+            "scenic_score": 0.99,
+            "difficulty_score": 0.72,
+            "restoration_score": 0.63
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": false,
+            "best_for": [
+                "iconic_hike",
+                "epic_views",
+                "sport_hiking",
+                "tourist_experience",
+                "mountain_photography"
+            ]
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/%C5%9Anie%C5%BCka_%28Sn%C4%9B%C5%BEka%2C_Schneekoppe%29_in_winter_2020%2C_Karkonosze_mountains_03.jpg/960px-%C5%9Anie%C5%BCka_%28Sn%C4%9B%C5%BEka%2C_Schneekoppe%29_in_winter_2020%2C_Karkonosze_mountains_03.jpg",
+        "description": "At 1,603 m, Śnieżka is the highest peak of the Sudetes and the Czech–Polish border ridge; the summit hosts a distinctive chapel and café and can be reached by hiking trails or the Polish Kopa cable car in season. Polish and Czech national park pages stress sudden weather shifts and strong winds near the top. Visitors routinely describe epic views yet also queues, wind chill, and crowding on peak summer and winter days—worth planning an early start or weekday visit."
+    },
+    {
+        "id": "szczeliniec_wielki",
+        "name": "Szczeliniec Wielki",
+        "category": "mountain",
+        "region": "Dolnośląskie",
+        "lat": 50.484814,
+        "lng": 16.341006,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.484814%2C16.341006",
+        "tags": [
+            "mountains",
+            "forest",
+            "rock_formations",
+            "viewpoints",
+            "nature",
+            "family_friendly",
+            "national_park",
+            "scenic",
+            "hiking",
+            "labyrinth"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.45,
+            "nature_score": 0.95,
+            "family_score": 0.84,
+            "crowd_score": 0.78,
+            "scenic_score": 0.98,
+            "difficulty_score": 0.42,
+            "restoration_score": 0.74
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": true,
+            "best_for": [
+                "family_daytrip",
+                "nature_reset",
+                "photography",
+                "light_hiking",
+                "kids_adventure"
+            ]
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Szczeliniec_Wielki_panorama_ze_szczytu_lato_szczyt.jpg/960px-Szczeliniec_Wielki_panorama_ze_szczytu_lato_szczyt.jpg",
+        "description": "Szczeliniec Wielki is the iconic flat-topped peak in Góry Stołowe National Park, famous for sandstone crevices, metal ladders, and long viewpoints over the Table Mountain plateau. Official park information stresses staying on marked routes across brittle rock. Review threads commonly celebrate the \"Grand Canyon of Poland\" scenery and family-friendly (though stair-heavy) ascent, paired with warnings about ticket/entry limits and holiday bottlenecks at the gate and summit labyrinth."
+    },
+    {
+        "id": "bledne_skaly",
+        "name": "Błędne Skały",
+        "category": "mountain",
+        "region": "Dolnośląskie",
+        "lat": 50.478265,
+        "lng": 16.290581,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.478265%2C16.290581",
+        "tags": [
+            "rock_labyrinth",
+            "forest",
+            "family_friendly",
+            "national_park",
+            "unique_landscape",
+            "kids_friendly",
+            "short_hike",
+            "nature"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.38,
+            "nature_score": 0.91,
+            "family_score": 0.92,
+            "crowd_score": 0.82,
+            "scenic_score": 0.87,
+            "difficulty_score": 0.25,
+            "restoration_score": 0.7
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": true,
+            "best_for": [
+                "kids_trip",
+                "short_walk",
+                "summer_daytrip",
+                "casual_exploration",
+                "family_photos"
+            ]
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/B%C5%82%C4%99dne_Ska%C5%82y_11.JPG/960px-B%C5%82%C4%99dne_Ska%C5%82y_11.JPG",
+        "description": "Błędne Skały is a tight sandstone maze inside Góry Stołowe National Park, with narrow passages and short loops ideal for children. Park signage emphasises one-way crowding management in peak season. Families on Google Reviews frequently call it memorable and photogenic but advise arriving early—wait times at the ticket window and inside the corridors climb sharply on holiday afternoons."
+    },
+    {
+        "id": "wielka_sowa",
+        "name": "Wielka Sowa",
+        "category": "mountain",
+        "region": "Góry Sowie",
+        "lat": 50.680278,
+        "lng": 16.485556,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.680278%2C16.485556",
+        "tags": [
+            "mountains",
+            "forest",
+            "viewtower",
+            "hiking",
+            "nature",
+            "moderate_hike",
+            "panoramic_views",
+            "less_commercial"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.66,
+            "nature_score": 0.9,
+            "family_score": 0.72,
+            "crowd_score": 0.58,
+            "scenic_score": 0.83,
+            "difficulty_score": 0.5,
+            "restoration_score": 0.86
+        },
+        "contextualTags": {
+            "crowded_weekends": false,
+            "quiet_offseason": true,
+            "best_for": [
+                "forest_escape",
+                "moderate_hike",
+                "viewtower_trip",
+                "quiet_nature",
+                "autumn_hiking"
+            ]
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/2016_Wie%C5%BCa_widokowa_na_Wielkiej_Sowie_2.jpg/960px-2016_Wie%C5%BCa_widokowa_na_Wielkiej_Sowie_2.jpg",
+        "description": "Wielka Sowa (1,015 m) is the highest summit of the Owl Mountains, known for its tall steel observation tower and deep forest approaches from several trailheads. Regional tourism descriptions market it as a quieter alternative to the Karkonosze. Hikers often cite rewarding 360° tower views and clear trail marking, while mentioning mud after rain and moderately steep forest climbs to the ridge."
+    },
+    {
+        "id": "karpatka",
+        "name": "Karpatka",
+        "category": "mountain",
+        "region": "Dolnośląskie",
+        "lat": 50.7775,
+        "lng": 15.74825,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.7775%2C15.74825",
+        "tags": [
+            "viewpoint",
+            "short_hike",
+            "nature",
+            "easy_access",
+            "panoramic_views",
+            "family_friendly",
+            "light_activity"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.62,
+            "nature_score": 0.72,
+            "family_score": 0.88,
+            "crowd_score": 0.42,
+            "scenic_score": 0.8,
+            "difficulty_score": 0.18,
+            "restoration_score": 0.78
+        },
+        "contextualTags": {
+            "crowded_weekends": false,
+            "quiet_offseason": true,
+            "best_for": [
+                "quick_stop",
+                "sunset_views",
+                "family_walk",
+                "light_reset",
+                "casual_photography"
+            ]
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/PL-Karpacz-Blick-08.jpg/960px-PL-Karpacz-Blick-08.jpg",
+        "description": "Karpatka is a western Karkonosze viewpoint ridge offering quick access from the Jelenia Góra–Piechowice side and sightlines toward the Jizera foothills. Local hiking bloggers emphasise its suitability as a shorter outing combined with nearby refuges. Public comments usually praise sunset panoramas and lighter crowds versus Sněžka routes, but fog and fast weather changes typical of the range are common grumbles."
+    },
+    {
+        "id": "klodzka_gora",
+        "name": "Kłodzka Góra",
+        "category": "mountain",
+        "region": "Dolnośląskie",
+        "lat": 50.394722,
+        "lng": 16.765833,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.394722%2C16.765833",
+        "tags": [
+            "mountains",
+            "viewtower",
+            "forest",
+            "less_touristic",
+            "nature",
+            "quiet_hiking",
+            "moderate_hike"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.8,
+            "nature_score": 0.89,
+            "family_score": 0.68,
+            "crowd_score": 0.32,
+            "scenic_score": 0.76,
+            "difficulty_score": 0.44,
+            "restoration_score": 0.9
+        },
+        "contextualTags": {
+            "crowded_weekends": false,
+            "quiet_offseason": true,
+            "best_for": [
+                "quiet_hike",
+                "mental_reset",
+                "forest_bathing",
+                "non_touristy_trip",
+                "slow_travel"
+            ]
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/2014_K%C5%82odzka_G%C3%B3ra_i_Ostra_G%C3%B3ra%2C_G%C3%B3ry_Bardzkie%2C_Sudety.jpg/960px-2014_K%C5%82odzka_G%C3%B3ra_i_Ostra_G%C3%B3ra%2C_G%C3%B3ry_Bardzkie%2C_Sudety.jpg",
+        "description": "Kłodzka Góra in the Bardzkie Mountains features a stone viewing tower and quieter forests east of the Kłodzko Basin. Provincial nature portals present it as a moderate half-day hike with birdwatching value. Trail reviews (Maps/social) tend to highlight solitude, tower views over the basin, and decent signage, with occasional notes on limited facilities at the top."
+    },
+    {
+        "id": "okole",
+        "name": "Okole",
+        "category": "mountain",
+        "region": "Dolnośląskie",
+        "lat": 50.838889,
+        "lng": 15.94,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.838889%2C15.94",
+        "tags": [
+            "mountains",
+            "forest",
+            "quiet",
+            "nature",
+            "viewpoints",
+            "less_known",
+            "hiking"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.9,
+            "nature_score": 0.87,
+            "family_score": 0.64,
+            "crowd_score": 0.18,
+            "scenic_score": 0.72,
+            "difficulty_score": 0.48,
+            "restoration_score": 0.94
+        },
+        "contextualTags": {
+            "crowded_weekends": false,
+            "quiet_offseason": true,
+            "best_for": [
+                "deep_reset",
+                "quiet_hiking",
+                "solo_walks",
+                "forest_escape",
+                "mindfulness"
+            ]
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Okole_mountain_2017.jpg/960px-Okole_mountain_2017.jpg",
+        "description": "Okole is a rocky minor peak in the Rudawy Janowickie range prized for short scrambles and views toward Sokoliki. Climbing and hiking guides mention bolted/technical variants nearby, though casual walkers stick to marked paths. Visitors often remark on dramatic cliff photo spots and relative calm outside peak hiking hours, while cautioning about icy steps in winter."
+    },
+    {
+        "id": "ksiaz_castle",
+        "name": "Książ Castle",
+        "category": "castle",
+        "region": "Dolnośląskie",
+        "lat": 50.842211,
+        "lng": 16.291846,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.842211%2C16.291846",
+        "tags": [
+            "castle",
+            "historic",
+            "undergrounds",
+            "forest",
+            "panoramic_views",
+            "tourist_hotspot",
+            "family_friendly",
+            "photogenic",
+            "gardens"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.32,
+            "nature_score": 0.78,
+            "family_score": 0.9,
+            "crowd_score": 0.9,
+            "scenic_score": 0.97,
+            "difficulty_score": 0.12,
+            "restoration_score": 0.82
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": false,
+            "best_for": [
+                "family_daytrip",
+                "castle_tour",
+                "photography",
+                "history_trip",
+                "gardens_walk"
+            ],
+            "fairytale_score": 0.95,
+            "history_score": 0.94,
+            "hotel_inside": true,
+            "ruins": false,
+            "lake_nearby": false,
+            "undergrounds": true
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Ksiaz_-_zamek_01.jpg/960px-Ksiaz_-_zamek_01.jpg",
+        "description": "Książ Castle is one of Poland’s largest residences—terraced Baroque façades, terraced gardens, and wartime tunnel networks beneath Wałbrzych’s hills. The official castle museum promotes guided underground routes and seasonal illuminations. Google reviewers routinely rave about the scale of interiors and grounds yet flag crowds, commercialised events, and long queues on holiday weekends; booking timed entries is a recurring tip."
+    },
+    {
+        "id": "czocha_castle",
+        "name": "Czocha Castle",
+        "category": "castle",
+        "region": "Dolnośląskie",
+        "lat": 51.030556,
+        "lng": 15.303611,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.030556%2C15.303611",
+        "tags": [
+            "castle",
+            "lake",
+            "fairytale",
+            "forest",
+            "hotel",
+            "mysterious",
+            "photogenic",
+            "historic",
+            "family_friendly"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.48,
+            "nature_score": 0.84,
+            "family_score": 0.88,
+            "crowd_score": 0.72,
+            "scenic_score": 0.96,
+            "difficulty_score": 0.1,
+            "restoration_score": 0.86
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": true,
+            "best_for": [
+                "weekend_trip",
+                "fantasy_vibes",
+                "romantic_trip",
+                "castle_hotel",
+                "photography"
+            ],
+            "fairytale_score": 0.99,
+            "history_score": 0.82,
+            "hotel_inside": true,
+            "ruins": false,
+            "lake_nearby": true,
+            "undergrounds": true
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Zamek_Czocha_front_1.jpg/960px-Zamek_Czocha_front_1.jpg",
+        "description": "Czocha Castle rises on the Polish Shore of Lake Leśniańskie, blending medieval masonry with neo-Gothic rebuilds and modern hotel stays. Marketing from the castle highlights themed tours, events, and lakeside scenery. Traveller reviews alternately praise fairytale photo spots, guide storytelling, and the lakeside setting versus critiques of crowded festival days, uneven maintenance in some wings, or upsell-heavy experiences—check the events calendar before driving in."
+    },
+    {
+        "id": "grodno_castle",
+        "name": "Grodno Castle",
+        "category": "castle",
+        "region": "Dolnośląskie",
+        "lat": 50.776389,
+        "lng": 16.408611,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.776389%2C16.408611",
+        "tags": [
+            "castle",
+            "mountains",
+            "lake",
+            "historic",
+            "viewtower",
+            "forest",
+            "hiking",
+            "family_friendly"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.58,
+            "nature_score": 0.86,
+            "family_score": 0.82,
+            "crowd_score": 0.62,
+            "scenic_score": 0.88,
+            "difficulty_score": 0.28,
+            "restoration_score": 0.78
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": true,
+            "best_for": [
+                "castle_hike",
+                "lake_views",
+                "short_adventure",
+                "family_trip",
+                "history_walk"
+            ],
+            "fairytale_score": 0.78,
+            "history_score": 0.88,
+            "hotel_inside": false,
+            "ruins": false,
+            "lake_nearby": true,
+            "undergrounds": false
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/ZamekGrodziec.jpg/960px-ZamekGrodziec.jpg",
+        "description": "This entry pins to Zamek Grodziec above Lake Bystrzyckie—a Gothic–Renaissance hillside fortress in Lower Silesia with terraced fortifications overlooking water. Municipal and castle sites outline defensive history and access paths from the lakeshore. Boating and hiking visitors often mention dramatic walls from the water and atmospheric ruins, while castle-specific reviews sometimes note limited opening hours off-season or steep approach paths."
+    },
+    {
+        "id": "bolkow_castle",
+        "name": "Bolków Castle",
+        "category": "castle",
+        "region": "Dolnośląskie",
+        "lat": 50.921779,
+        "lng": 16.097933,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.921779%2C16.097933",
+        "tags": [
+            "castle",
+            "ruins",
+            "historic",
+            "fortress",
+            "medieval",
+            "events",
+            "viewpoint"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.62,
+            "nature_score": 0.66,
+            "family_score": 0.7,
+            "crowd_score": 0.45,
+            "scenic_score": 0.8,
+            "difficulty_score": 0.22,
+            "restoration_score": 0.64
+        },
+        "contextualTags": {
+            "crowded_weekends": false,
+            "quiet_offseason": true,
+            "best_for": [
+                "medieval_history",
+                "castle_ruins",
+                "light_trip",
+                "events",
+                "photography"
+            ],
+            "fairytale_score": 0.72,
+            "history_score": 0.9,
+            "hotel_inside": false,
+            "ruins": true,
+            "lake_nearby": false,
+            "undergrounds": false
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/2018_Zamek_w_Bolkowie_02.jpg/960px-2018_Zamek_w_Bolkowie_02.jpg",
+        "description": "Bolków Castle is a brick Teutonic-era hill fortress anchoring the Nysa Łużycka tourism circle, hosting reenactments and concerts in its bailey. Heritage listings stress its medieval defensive plan. Reviews typically celebrate sunsets over the Nyskie Plain and festival atmosphere but warn about slippery cobbles in rain and sparse interiors outside event weekends—ideal for history buffs who enjoy ruin ambience."
+    },
+    {
+        "id": "chojnik_castle",
+        "name": "Chojnik Castle",
+        "category": "castle",
+        "region": "Karkonosze",
+        "lat": 50.833826,
+        "lng": 15.644145,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.833826%2C15.644145",
+        "tags": [
+            "castle",
+            "ruins",
+            "mountains",
+            "forest",
+            "hiking",
+            "panoramic_views",
+            "historic",
+            "national_park"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.68,
+            "nature_score": 0.92,
+            "family_score": 0.64,
+            "crowd_score": 0.55,
+            "scenic_score": 0.95,
+            "difficulty_score": 0.46,
+            "restoration_score": 0.58
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": true,
+            "best_for": [
+                "castle_hike",
+                "mountain_views",
+                "nature_trip",
+                "history_and_hiking",
+                "photography"
+            ],
+            "fairytale_score": 0.84,
+            "history_score": 0.91,
+            "hotel_inside": false,
+            "ruins": true,
+            "lake_nearby": false,
+            "undergrounds": false
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/2018_Zamek_Chojnik_25.jpg/960px-2018_Zamek_Chojnik_25.jpg",
+        "description": "Chojnik Castle ruin crowns a basalt knoll within Karkonosze National Park, reached by a popular stone path and known for cliff-edge viewpoints toward Jelenia Góra. Park regulations remind visitors to stay away from unstable wall sections. Hiking comments often blend awe at the narrow ridge approach with frustration about summer foot traffic and wind exposure—good footwear is a constant refrain."
+    },
+    {
+        "id": "moszna_castle",
+        "name": "Moszna Castle",
+        "category": "castle",
+        "region": "Opolskie",
+        "lat": 50.440788,
+        "lng": 17.767552,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.440788%2C17.767552",
+        "tags": [
+            "castle",
+            "fairytale",
+            "palace",
+            "gardens",
+            "hotel",
+            "photogenic",
+            "romantic",
+            "family_friendly"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.4,
+            "nature_score": 0.7,
+            "family_score": 0.9,
+            "crowd_score": 0.82,
+            "scenic_score": 0.99,
+            "difficulty_score": 0.08,
+            "restoration_score": 0.9
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": false,
+            "best_for": [
+                "romantic_trip",
+                "fairytale_experience",
+                "family_walk",
+                "photography",
+                "weekend_escape"
+            ],
+            "fairytale_score": 1,
+            "history_score": 0.76,
+            "hotel_inside": true,
+            "ruins": false,
+            "lake_nearby": false,
+            "undergrounds": false
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Moszna_zamek3.jpg",
+        "description": "Moszna Castle near Opole is famed for Romantic spires, palm-house greenrooms, and large manicured grounds. The estate promotes hotel stays, weddings, and casual garden walks. Public reviews swing between \"Disney-like\" enthusiasm for architecture and photography and practical complaints about parking bottlenecks, partial interior closures, or crowded holiday Sunday queues."
+    },
+    {
+        "id": "wojanow_palace",
+        "name": "Wojanów Palace",
+        "category": "palace",
+        "region": "Dolnośląskie",
+        "lat": 50.875291,
+        "lng": 15.813745,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.875291%2C15.813745",
+        "tags": [
+            "palace",
+            "hotel",
+            "gardens",
+            "luxury",
+            "historic",
+            "quiet",
+            "romantic"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.82,
+            "nature_score": 0.78,
+            "family_score": 0.66,
+            "crowd_score": 0.28,
+            "scenic_score": 0.88,
+            "difficulty_score": 0.05,
+            "restoration_score": 0.94
+        },
+        "contextualTags": {
+            "crowded_weekends": false,
+            "quiet_offseason": true,
+            "best_for": [
+                "slow_travel",
+                "romantic_escape",
+                "spa_weekend",
+                "quiet_rest",
+                "historic_hotel"
+            ],
+            "fairytale_score": 0.8,
+            "history_score": 0.72,
+            "hotel_inside": true,
+            "ruins": false,
+            "lake_nearby": false,
+            "undergrounds": false
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/2016_Pa%C5%82ac_w_Wojanowie_6.jpg/960px-2016_Pa%C5%82ac_w_Wojanowie_6.jpg",
+        "description": "Pałac Wojanów pairs Baroque–Classicist palace architecture with boutique lodging and spa services in the Jelenia Góra valley estates. Local luxury travel blurbs emphasise proximity to Karkonosze trunk roads. Guest write-ups regularly mention peaceful gardens, interiors with vintage detail, and attentive spa staff, contrasted with occasional notes on dated bathrooms in certain wings or weekend wedding noise."
+    },
+    {
+        "id": "lomnica_palace",
+        "name": "Łomnica Palace",
+        "category": "palace",
+        "region": "Dolnośląskie",
+        "lat": 50.876608,
+        "lng": 15.808665,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.876608%2C15.808665",
+        "tags": [
+            "palace",
+            "historic",
+            "gardens",
+            "family_friendly",
+            "museum",
+            "quiet",
+            "local_food"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.76,
+            "nature_score": 0.72,
+            "family_score": 0.8,
+            "crowd_score": 0.36,
+            "scenic_score": 0.84,
+            "difficulty_score": 0.06,
+            "restoration_score": 0.91
+        },
+        "contextualTags": {
+            "crowded_weekends": false,
+            "quiet_offseason": true,
+            "best_for": [
+                "family_relax",
+                "museum_visit",
+                "quiet_weekend",
+                "gardens_walk",
+                "slow_travel"
+            ],
+            "fairytale_score": 0.74,
+            "history_score": 0.78,
+            "hotel_inside": false,
+            "ruins": false,
+            "lake_nearby": false,
+            "undergrounds": false
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Palac_Lomnica_02.jpg/960px-Palac_Lomnica_02.jpg",
+        "description": "Łomnica Palace near Mysłakowice is a museum-manor with furnished salons, craft workshops, and café service on wooded grounds. Regional culture sites stress noble Silesian interiors. Visitors often highlight guided storytelling, kid workshops, and relaxed garden time; English-only guests sometimes wish for more translated labels."
+    },
+    {
+        "id": "jezioro_bystrzyckie",
+        "name": "Jezioro Bystrzyckie",
+        "category": "lake",
+        "region": "Dolnośląskie",
+        "lat": 50.772,
+        "lng": 16.4085,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.772%2C16.4085",
+        "tags": [
+            "lake",
+            "mountains",
+            "forest",
+            "kayaking",
+            "family_friendly",
+            "scenic",
+            "dam",
+            "nature",
+            "relax"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.72,
+            "nature_score": 0.9,
+            "family_score": 0.82,
+            "crowd_score": 0.48,
+            "scenic_score": 0.91,
+            "difficulty_score": 0.08,
+            "restoration_score": 0.92
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": true,
+            "best_for": [
+                "lake_relax",
+                "kayaking",
+                "nature_reset",
+                "family_trip",
+                "slow_weekend"
+            ],
+            "swimming": true,
+            "water_sports": true,
+            "wild_beach": false,
+            "cafes_nearby": true
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Jezioro_Bystrzyckie_%28woj._dolno%C5%9Bl%C4%85skie%29.jpg/960px-Jezioro_Bystrzyckie_%28woj._dolno%C5%9Bl%C4%85skie%29.jpg",
+        "description": "This dam reservoir beneath Grodziec Castle threads through forested Góry Kamienne valleys, supporting kayaking, sailing schools, and lakeside cycling. Polish Water Management briefs describe hydro history and leisure zoning. Summertime Google posts often praise clear mountain water and SUP-friendly bays, while warning about gusty wind on the main fetch and busy parking at public beaches."
+    },
+    {
+        "id": "jezioro_mietkowskie",
+        "name": "Jezioro Mietkowskie",
+        "category": "lake",
+        "region": "Dolnośląskie",
+        "lat": 50.957228,
+        "lng": 16.618744,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.957228%2C16.618744",
+        "tags": [
+            "lake",
+            "beach",
+            "windsurfing",
+            "sunset",
+            "family_friendly",
+            "near_wroclaw",
+            "summer",
+            "water_sports"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.44,
+            "nature_score": 0.74,
+            "family_score": 0.86,
+            "crowd_score": 0.76,
+            "scenic_score": 0.78,
+            "difficulty_score": 0.04,
+            "restoration_score": 0.73
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": false,
+            "best_for": [
+                "summer_daytrip",
+                "sunset",
+                "beach_time",
+                "windsurfing",
+                "family_swim"
+            ],
+            "swimming": true,
+            "water_sports": true,
+            "wild_beach": true,
+            "cafes_nearby": false
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/JezioroMietkowskie_2.jpg/960px-JezioroMietkowskie_2.jpg",
+        "description": "Jezioro Mietkowskie is Greater Wrocław’s largest weekend water hub—sandy arms, windsurfing schools, and cycling loops from the city’s south-western commuter towns. Local municipality pages note supervised swimming zones in season. Reviews love proximity to Wrocław yet grumble about August beach crowding, algae news in warm weeks, and paid parking on hot Saturdays."
+    },
+    {
+        "id": "zalew_stara_morawa",
+        "name": "Zalew Stara Morawa",
+        "category": "lake",
+        "region": "Dolnośląskie",
+        "lat": 50.2685,
+        "lng": 16.8705,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.2685%2C16.8705",
+        "tags": [
+            "lake",
+            "mountains",
+            "clear_water",
+            "family_friendly",
+            "beach",
+            "nature",
+            "summer",
+            "scenic"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.68,
+            "nature_score": 0.88,
+            "family_score": 0.9,
+            "crowd_score": 0.52,
+            "scenic_score": 0.89,
+            "difficulty_score": 0.05,
+            "restoration_score": 0.9
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": true,
+            "best_for": [
+                "mountain_swim",
+                "family_relax",
+                "summer_escape",
+                "nature_reset",
+                "weekend_trip"
+            ],
+            "swimming": true,
+            "water_sports": false,
+            "wild_beach": false,
+            "cafes_nearby": true
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/2016_Zalew_w_Starej_Morawie_2.jpg/960px-2016_Zalew_w_Starej_Morawie_2.jpg",
+        "description": "Zalew Stara Morawa is a Śnieżnik foreland reservoir known for mountain-framed bathing, campsites, and pedal boats. Tourist office copy leans on clean water and family shallows. Traveller feedback often cites scenery versus occasional gripes about limited gastronomy nearby or chilly water outside July–August."
+    },
+    {
+        "id": "jezioro_nyskie",
+        "name": "Jezioro Nyskie",
+        "category": "lake",
+        "region": "Opolskie",
+        "lat": 50.453916,
+        "lng": 17.273961,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.453916%2C17.273961",
+        "tags": [
+            "lake",
+            "beach",
+            "resort",
+            "water_sports",
+            "camping",
+            "family_friendly",
+            "summer_destination"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.38,
+            "nature_score": 0.7,
+            "family_score": 0.92,
+            "crowd_score": 0.82,
+            "scenic_score": 0.76,
+            "difficulty_score": 0.03,
+            "restoration_score": 0.68
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": false,
+            "best_for": [
+                "beach_weekend",
+                "camping",
+                "water_activities",
+                "family_vacation",
+                "summer_trip"
+            ],
+            "swimming": true,
+            "water_sports": true,
+            "wild_beach": false,
+            "cafes_nearby": true
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Jezioro_Nyskie_-_Panorama.jpg/960px-Jezioro_Nyskie_-_Panorama.jpg",
+        "description": "Lake Nyskie (Turawski complex) is a major Oder-basin recreation water: piers, sailing, camping beaches, and cycling along the embankment. Voivodeship materials discuss flood-management context. Online reviews highlight wide beaches and water sports infrastructure but mention summer jet-ski noise and finding shade on treeless stretches."
+    },
+    {
+        "id": "jezioro_turawskie",
+        "name": "Jezioro Turawskie",
+        "category": "lake",
+        "region": "Opolskie",
+        "lat": 50.725413,
+        "lng": 18.115449,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.725413%2C18.115449",
+        "tags": [
+            "lake",
+            "forest",
+            "beach",
+            "cycling",
+            "camping",
+            "family_friendly",
+            "water_sports"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.58,
+            "nature_score": 0.82,
+            "family_score": 0.88,
+            "crowd_score": 0.62,
+            "scenic_score": 0.79,
+            "difficulty_score": 0.04,
+            "restoration_score": 0.81
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": true,
+            "best_for": [
+                "cycling_trip",
+                "family_relax",
+                "camping",
+                "lake_weekend",
+                "water_sports"
+            ],
+            "swimming": true,
+            "water_sports": true,
+            "wild_beach": true,
+            "cafes_nearby": true
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Jezioro_Turawskie_Du%C5%BCe.jpg/960px-Jezioro_Turawskie_Du%C5%BCe.jpg",
+        "description": "Jezioro Duże (Turawskie) pairs forested banks north of Opole with long rollerblading paths and sailing clubs. Regional guides push ecotourism loops around the cluster of lakes. Families frequently commend calm water for SUP/kayak hires; anglers and birders note zoning rules and occasional blue-green algae advisories to watch in press."
+    },
+    {
+        "id": "kopalnia_wroclaw_beach",
+        "name": "Kopalnia Wrocław",
+        "category": "beach",
+        "region": "Dolnośląskie",
+        "lat": 51.206677,
+        "lng": 16.939769,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.206677%2C16.939769",
+        "tags": [
+            "beach",
+            "wakepark",
+            "summer",
+            "near_wroclaw",
+            "water_sports",
+            "youth",
+            "cafes",
+            "family_friendly"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.22,
+            "nature_score": 0.58,
+            "family_score": 0.82,
+            "crowd_score": 0.92,
+            "scenic_score": 0.68,
+            "difficulty_score": 0.02,
+            "restoration_score": 0.56
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": false,
+            "best_for": [
+                "summer_fun",
+                "wakeboarding",
+                "friends_trip",
+                "beach_day",
+                "active_relax"
+            ],
+            "swimming": true,
+            "water_sports": true,
+            "wild_beach": false,
+            "cafes_nearby": true
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Vratislav_reka.JPG",
+        "description": "Kopalnia (PWS \"Kopalnia\") is Wrocław’s landscaped urban beach and recreation dock on the Odra corridor—import sand, bars, wake lines, and event stages repurposing a former industrial river island vibe. City leisure press emphasises transit access. Patrons praise city sunsets and cocktails yet vent about loud weekend events, entry lines, and muddy grass after storms—check the club calendar."
+    },
+    {
+        "id": "plaza_stogow_jezioro_mietkowskie",
+        "name": "Plaża Stogów Mietków",
+        "category": "beach",
+        "region": "Dolnośląskie",
+        "lat": 50.9515,
+        "lng": 16.6475,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.9515%2C16.6475",
+        "tags": [
+            "beach",
+            "wild_beach",
+            "sunset",
+            "summer",
+            "family_friendly",
+            "near_wroclaw",
+            "nature"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.52,
+            "nature_score": 0.72,
+            "family_score": 0.8,
+            "crowd_score": 0.74,
+            "scenic_score": 0.82,
+            "difficulty_score": 0.01,
+            "restoration_score": 0.75
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": true,
+            "best_for": [
+                "sunset_trip",
+                "beach_relax",
+                "picnic",
+                "family_swim",
+                "summer_evening"
+            ],
+            "swimming": true,
+            "water_sports": false,
+            "wild_beach": true,
+            "cafes_nearby": false
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/JezioroMietkowskie_2.jpg/960px-JezioroMietkowskie_2.jpg",
+        "description": "Plaża Stogów is a popular wilder bay on Jezioro Mietkowskie facing open fetch—locals treat it as sunset picnic turf. There is little formal infrastructure, which reviewers frame as either romantic quiet or lack of toilets/snacks depending on expectations. Bring shade and shoes for submerged stones common in Polish notes."
+    },
+    {
+        "id": "jezioro_lebskie_beach",
+        "name": "Plaża Łebsko",
+        "category": "beach",
+        "region": "Pomorskie",
+        "lat": 54.7065,
+        "lng": 17.538,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=54.7065%2C17.538",
+        "tags": [
+            "beach",
+            "baltic_sea",
+            "sand_dunes",
+            "national_park",
+            "wild_nature",
+            "long_walks",
+            "scenic"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.74,
+            "nature_score": 0.98,
+            "family_score": 0.76,
+            "crowd_score": 0.46,
+            "scenic_score": 0.99,
+            "difficulty_score": 0.08,
+            "restoration_score": 0.98
+        },
+        "contextualTags": {
+            "crowded_weekends": false,
+            "quiet_offseason": true,
+            "best_for": [
+                "deep_reset",
+                "sea_escape",
+                "long_walks",
+                "nature_retreat",
+                "photography"
+            ],
+            "swimming": true,
+            "water_sports": false,
+            "wild_beach": true,
+            "cafes_nearby": false
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Dunes_of_%C5%81eba_kz07.jpg/960px-Dunes_of_%C5%81eba_kz07.jpg",
+        "description": "Łebsko is the vast coastal lagoon behind Słowiński National Park dunes—long shallows, bird hides, and hiking links to Czołpin and Gardeña swatches of moving sands. UNESCO-related nature copy stresses strict dune protection corridors. Travellers rave about wilderness ambience yet caution about chilly Baltic wind, biting insects in June evenings, and driving/parking logistics near park gates."
+    },
+    {
+        "id": "energylandia",
+        "name": "Energylandia",
+        "category": "active_leisure",
+        "region": "Małopolskie",
+        "lat": 49.999396,
+        "lng": 19.409816,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=49.999396%2C19.409816",
+        "tags": [
+            "amusement_park",
+            "rollercoasters",
+            "family_friendly",
+            "extreme",
+            "water_park",
+            "kids",
+            "adrenaline",
+            "theme_park"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.08,
+            "nature_score": 0.22,
+            "family_score": 0.96,
+            "crowd_score": 0.98,
+            "scenic_score": 0.66,
+            "difficulty_score": 0.18,
+            "restoration_score": 0.48
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": false,
+            "best_for": [
+                "family_fun",
+                "adrenaline",
+                "teenagers",
+                "summer_trip",
+                "friends_group"
+            ],
+            "indoor_option": false,
+            "weather_dependent": true,
+            "kids_friendly": true,
+            "extreme_level": 0.92
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Energylandia_-_Entrance_%282018%29.jpg/960px-Energylandia_-_Entrance_%282018%29.jpg",
+        "description": "Poland’s largest amusement resort stacks Hyperion-class coasters, themed zones, and the Aqualantis water park an hour from Kraków. The operator publishes height restrictions and Fast Pass tiers openly. Guest reviews cluster around \"worth a full day\" thrill praise versus complaints on peak-season queue times, scattered food pricing, and heat on asphalt plazas—hydration and show schedule planning help."
+    },
+    {
+        "id": "suntago",
+        "name": "Suntago",
+        "category": "active_leisure",
+        "region": "Mazowieckie",
+        "lat": 51.987528,
+        "lng": 20.458611,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.987528%2C20.458611",
+        "tags": [
+            "water_park",
+            "slides",
+            "spa",
+            "family_friendly",
+            "indoor",
+            "relax",
+            "tropical",
+            "all_weather"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.24,
+            "nature_score": 0.18,
+            "family_score": 0.94,
+            "crowd_score": 0.9,
+            "scenic_score": 0.62,
+            "difficulty_score": 0.06,
+            "restoration_score": 0.7
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": false,
+            "best_for": [
+                "winter_escape",
+                "family_relax",
+                "water_fun",
+                "spa_day",
+                "kids_trip"
+            ],
+            "indoor_option": true,
+            "weather_dependent": false,
+            "kids_friendly": true,
+            "extreme_level": 0.54
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Suntago_slides_construction.jpg/960px-Suntago_slides_construction.jpg",
+        "description": "Park of Poland / Suntago near Mszczonów brands itself Europe’s largest indoor aquapark hall—tropical air, multi-level slides, and wave pools year-round. Press kits emphasise climate-controlled escapes for Warsaw day-trippers. Reviewers love kid energy burn and winter swimming yet cite locker congestion, echoing noise, and weekend wristband lines as pain points."
+    },
+    {
+        "id": "splyw_bardo",
+        "name": "Spływ Pontonowy Bardo",
+        "category": "active_leisure",
+        "region": "Dolnośląskie",
+        "lat": 50.501,
+        "lng": 16.7425,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.501%2C16.7425",
+        "tags": [
+            "rafting",
+            "river",
+            "nature",
+            "mountains",
+            "summer",
+            "family_friendly",
+            "outdoor",
+            "kayaking"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.72,
+            "nature_score": 0.94,
+            "family_score": 0.84,
+            "crowd_score": 0.42,
+            "scenic_score": 0.9,
+            "difficulty_score": 0.38,
+            "restoration_score": 0.92
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": true,
+            "best_for": [
+                "summer_adventure",
+                "nature_reset",
+                "group_trip",
+                "active_relax",
+                "family_activity"
+            ],
+            "indoor_option": false,
+            "weather_dependent": true,
+            "kids_friendly": true,
+            "extreme_level": 0.34
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/2015_Nysa_K%C5%82odzka_w_Bardzie.jpg/960px-2015_Nysa_K%C5%82odzka_w_Bardzie.jpg",
+        "description": "Commercial rafting on the Nysa Kłodzka through the Bardo gorge offers short whitewater riffles beneath cliff churches and road bridges—local outfitters publish seasonal water levels. Participants on Maps recommend morning slots for calmer water with kids and wets when the dam releases; some seasons get critiqued as \"too gentle\" or briefly chaotic after rains—always confirm outfitter briefings."
+    },
+    {
+        "id": "sky_walk_swieradow",
+        "name": "Sky Walk Świeradów-Zdrój",
+        "category": "active_leisure",
+        "region": "Dolnośląskie",
+        "lat": 50.89999,
+        "lng": 15.33719,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.89999%2C15.33719",
+        "tags": [
+            "viewpoint",
+            "mountains",
+            "family_friendly",
+            "walking",
+            "photography",
+            "nature",
+            "tourist_attraction"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.36,
+            "nature_score": 0.82,
+            "family_score": 0.92,
+            "crowd_score": 0.84,
+            "scenic_score": 0.96,
+            "difficulty_score": 0.16,
+            "restoration_score": 0.8
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": false,
+            "best_for": [
+                "family_trip",
+                "panoramic_views",
+                "instagram_spot",
+                "light_activity",
+                "mountain_trip"
+            ],
+            "indoor_option": false,
+            "weather_dependent": true,
+            "kids_friendly": true,
+            "extreme_level": 0.18
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Ansicht_Sky_Walk_Swieradow_Zdroj_von_Stog_Izery.jpg/960px-Ansicht_Sky_Walk_Swieradow_Zdroj_von_Stog_Izery.jpg",
+        "description": "Sky Walk Świeradów is a spiralling timber observation ramp on Stóg Izerski with lookout terraces above Jizera timberline. Destination marketing highlights barrier-free sections and winter mountain silhouettes. Visitors frequently call views stunning yet mention ticket prices, wind exposure, and café waits—sunrise photographers should pack layers even in summer."
+    },
+    {
+        "id": "wakepark_wroclaw",
+        "name": "WakePark Wrocław",
+        "category": "active_leisure",
+        "region": "Dolnośląskie",
+        "lat": 51.140293,
+        "lng": 16.934129,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.140293%2C16.934129",
+        "tags": [
+            "wakeboarding",
+            "water_sports",
+            "summer",
+            "youth",
+            "adrenaline",
+            "lake",
+            "friends"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.18,
+            "nature_score": 0.56,
+            "family_score": 0.62,
+            "crowd_score": 0.88,
+            "scenic_score": 0.68,
+            "difficulty_score": 0.52,
+            "restoration_score": 0.62
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": false,
+            "best_for": [
+                "active_weekend",
+                "water_sports",
+                "friends_trip",
+                "summer_fun",
+                "beginners_wakeboarding"
+            ],
+            "indoor_option": false,
+            "weather_dependent": true,
+            "kids_friendly": false,
+            "extreme_level": 0.72
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/JezioroMietkowskie_2.jpg/960px-JezioroMietkowskie_2.jpg",
+        "description": "Wrocław WakePark runs cable wakeboarding and beginner lessons on a city gravel-pit/lagoon network north-east of the centre. School sites list rental gear and coaching blocks. User reviews praise progression for novices and chill beer-garden energy but note crowded evening lines after work and cool water early/late season without a suit."
+    },
+    {
+        "id": "czarna_gora_bike_park",
+        "name": "Czarna Góra Bike Park",
+        "category": "active_leisure",
+        "region": "Dolnośląskie",
+        "lat": 50.260081,
+        "lng": 16.819444,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.260081%2C16.819444",
+        "tags": [
+            "mountain_biking",
+            "downhill",
+            "mountains",
+            "adrenaline",
+            "sports",
+            "summer",
+            "bike_park"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.42,
+            "nature_score": 0.88,
+            "family_score": 0.38,
+            "crowd_score": 0.66,
+            "scenic_score": 0.92,
+            "difficulty_score": 0.82,
+            "restoration_score": 0.72
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": true,
+            "best_for": [
+                "mountain_biking",
+                "adrenaline",
+                "sport_trip",
+                "advanced_riders",
+                "active_weekend"
+            ],
+            "indoor_option": false,
+            "weather_dependent": true,
+            "kids_friendly": false,
+            "extreme_level": 0.88
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/2016_O%C5%9Brodek_Narciarski_Czarna_G%C3%B3ra.jpg/960px-2016_O%C5%9Brodek_Narciarski_Czarna_G%C3%B3ra.jpg",
+        "description": "Czarna Góra ski area in winter reopens lift-served MTB trails in summer—gravity lines, skill parks, and bike wash in the Kłodzko basin. Bike-park PDFs publish trail difficulties. Riders commend machine-built flow on dry days yet warn about brake-burning steeps, lift etiquette learning curves, and occasional midweek maintenance closures—check bike-park status pages."
+    },
+    {
+        "id": "park_linowy_partynice",
+        "name": "Park Linowy Partynice",
+        "category": "active_leisure",
+        "region": "Dolnośląskie",
+        "lat": 51.057434,
+        "lng": 16.996514,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.057434%2C16.996514",
+        "tags": [
+            "rope_park",
+            "family_friendly",
+            "kids",
+            "outdoor",
+            "forest",
+            "active_fun",
+            "climbing"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.48,
+            "nature_score": 0.64,
+            "family_score": 0.94,
+            "crowd_score": 0.58,
+            "scenic_score": 0.58,
+            "difficulty_score": 0.34,
+            "restoration_score": 0.74
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": false,
+            "best_for": [
+                "kids_activity",
+                "family_weekend",
+                "light_adventure",
+                "birthday_trip",
+                "outdoor_fun"
+            ],
+            "indoor_option": false,
+            "weather_dependent": true,
+            "kids_friendly": true,
+            "extreme_level": 0.42
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Park_linowy_Rudnica_K%C5%82%C4%99bowiec_gmina_Wa%C5%82cz.jpg/960px-Park_linowy_Rudnica_K%C5%82%C4%99bowiec_gmina_Wa%C5%82cz.jpg",
+        "description": "Partynice rope course clusters ziplines and harness routes in riverside forest near Wrocław’s south horse-racing neighbourhood. Operator pages spell age/height lanes. Parent reviews highlight kids’ birthday suitability and coaching patience; occasional complaints cite birthday-party bottlenecks or heat on high ropes in July—book first slots in heat waves."
+    },
+    {
+        "id": "gory_sowie_trails",
+        "name": "Góry Sowie Trail Running",
+        "category": "active_leisure",
+        "region": "Dolnośląskie",
+        "lat": 50.680278,
+        "lng": 16.485556,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.680278%2C16.485556",
+        "tags": [
+            "trail_running",
+            "mountains",
+            "forest",
+            "nature",
+            "fitness",
+            "quiet",
+            "scenic"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.84,
+            "nature_score": 0.96,
+            "family_score": 0.42,
+            "crowd_score": 0.24,
+            "scenic_score": 0.9,
+            "difficulty_score": 0.66,
+            "restoration_score": 0.95
+        },
+        "contextualTags": {
+            "crowded_weekends": false,
+            "quiet_offseason": true,
+            "best_for": [
+                "deep_reset",
+                "fitness_trip",
+                "solo_activity",
+                "forest_escape",
+                "trail_running"
+            ],
+            "indoor_option": false,
+            "weather_dependent": true,
+            "kids_friendly": false,
+            "extreme_level": 0.52
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Gory_Sowie_02.jpg/960px-Gory_Sowie_02.jpg",
+        "description": "The Owl Mountains trail network connects Walim mysteries lore, forest huts, and long ridge runs—trail-running bloggers pitch \"Sudeten toughness without Sněžka tourist density\". Strava/Maps athletes mention rooty climbs, fog beauty, and sporadic stray dog anecdotes; GPS battery and storm planning come up often in Polish ultrarunner comments."
+    },
+    {
+        "id": "termy_cieplickie",
+        "name": "Termy Cieplickie",
+        "category": "wellness",
+        "region": "Dolnośląskie",
+        "lat": 50.859713,
+        "lng": 15.68269,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.859713%2C15.68269",
+        "tags": [
+            "thermal_spa",
+            "wellness",
+            "mountains",
+            "relax",
+            "family_friendly",
+            "sauna",
+            "indoor_pool",
+            "healing_water"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.54,
+            "nature_score": 0.72,
+            "family_score": 0.86,
+            "crowd_score": 0.66,
+            "scenic_score": 0.74,
+            "difficulty_score": 0.02,
+            "restoration_score": 0.9
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": true,
+            "best_for": [
+                "muscle_recovery",
+                "winter_relax",
+                "family_spa",
+                "mountain_trip",
+                "stress_relief"
+            ],
+            "spa_zone": true,
+            "sauna": true,
+            "adults_only_zone": false,
+            "hotel_inside": false
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Jelenia_Gora_Termy_Cieplice_2.jpg/960px-Jelenia_Gora_Termy_Cieplice_2.jpg",
+        "description": "Termy Cieplickie in Jelenia Góra’s historic Cieplice district pairs deep geothermal pools, saunas, and medical-spa heritage near theatre colonnades. City spa brochures cite mineral-water chemistry. Guests compliment slide variety for kids and mountain-trip recovery soaks yet mention locker-room bustle, acoustics in peak holiday sessions, and extra fees for premium saunas."
+    },
+    {
+        "id": "malinowy_zdroj",
+        "name": "Malinowy Zdrój",
+        "category": "wellness",
+        "region": "Świętokrzyskie",
+        "lat": 50.360833,
+        "lng": 20.885278,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.360833%2C20.885278",
+        "tags": [
+            "spa_hotel",
+            "medical_spa",
+            "quiet",
+            "healing",
+            "adults",
+            "wellness",
+            "relax",
+            "nature"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.92,
+            "nature_score": 0.74,
+            "family_score": 0.34,
+            "crowd_score": 0.18,
+            "scenic_score": 0.7,
+            "difficulty_score": 0.01,
+            "restoration_score": 0.98
+        },
+        "contextualTags": {
+            "crowded_weekends": false,
+            "quiet_offseason": true,
+            "best_for": [
+                "deep_reset",
+                "burnout_recovery",
+                "solo_retreat",
+                "healing_trip",
+                "slow_weekend"
+            ],
+            "spa_zone": true,
+            "sauna": true,
+            "adults_only_zone": true,
+            "hotel_inside": true
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Solec-Zdr%C3%B3j%2C_Hotel_Malinowy_Zdr%C3%B3j_%28HB32%29.jpg/960px-Solec-Zdr%C3%B3j%2C_Hotel_Malinowy_Zdr%C3%B3j_%28HB32%29.jpg",
+        "description": "Hotel Malinowy Zdrój anchors a modern medical-spa wing in Solec-Zdrój’s Świętokrzyskie springs valley, focused on cardiorehab, diet labs, and silence-oriented adult stays. Health-travel write-ups stress doctor-led programmes over party tourism. English-language reviews are thinner but Polish guests often note professional diagnostics, strict meal plans, and occasional dated TV-room aesthetics in standard rooms."
+    },
+    {
+        "id": "suntago_relax",
+        "name": "Suntago Relax & Saunaria",
+        "category": "wellness",
+        "region": "Mazowieckie",
+        "lat": 51.987528,
+        "lng": 20.458611,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=51.987528%2C20.458611",
+        "tags": [
+            "spa",
+            "sauna",
+            "thermal_pools",
+            "tropical",
+            "wellness",
+            "indoor",
+            "massage",
+            "all_weather"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.28,
+            "nature_score": 0.24,
+            "family_score": 0.72,
+            "crowd_score": 0.88,
+            "scenic_score": 0.66,
+            "difficulty_score": 0.01,
+            "restoration_score": 0.78
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": false,
+            "best_for": [
+                "winter_escape",
+                "spa_day",
+                "sauna_experience",
+                "friends_relax",
+                "weekend_recovery"
+            ],
+            "spa_zone": true,
+            "sauna": true,
+            "adults_only_zone": true,
+            "hotel_inside": true
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Suntago_hol.jpg/960px-Suntago_hol.jpg",
+        "description": "Relax & Saunaria is Suntago’s adults-oriented thermal-sauna district—ritual saunas, brine rooms, and quiet pools satellite to the main slide hall. Venue messaging distinguishes it from the kid-heavy zones. Finnish-sauna regulars praise infusion schedules on good days yet gripe when quiet etiquette breaks down during sold-out couples’ weekends or hen parties—weekday evenings skew calmer."
+    },
+    {
+        "id": "dr_irena_eris_polanica",
+        "name": "Hotel SPA Dr Irena Eris Polanica-Zdrój",
+        "category": "wellness",
+        "region": "Dolnośląskie",
+        "lat": 50.411493,
+        "lng": 16.50275,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.411493%2C16.50275",
+        "tags": [
+            "luxury_spa",
+            "mountains",
+            "wellness",
+            "forest",
+            "massage",
+            "quiet",
+            "premium",
+            "relax"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.84,
+            "nature_score": 0.86,
+            "family_score": 0.48,
+            "crowd_score": 0.34,
+            "scenic_score": 0.9,
+            "difficulty_score": 0.01,
+            "restoration_score": 0.97
+        },
+        "contextualTags": {
+            "crowded_weekends": false,
+            "quiet_offseason": true,
+            "best_for": [
+                "luxury_retreat",
+                "stress_relief",
+                "romantic_weekend",
+                "forest_reset",
+                "spa_escape"
+            ],
+            "spa_zone": true,
+            "sauna": true,
+            "adults_only_zone": true,
+            "hotel_inside": true
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/2013_Polanica_Zdr%C3%B3j%2C_park_zdrojowy%2C_37.jpg/960px-2013_Polanica_Zdr%C3%B3j%2C_park_zdrojowy%2C_37.jpg",
+        "description": "The Dr Irena Eris SPA Institute in Polanica-Zdrój pairs five-star cosmetic branding with indoor pools, treatment rooms, and direct access to villa-lined spa parks. Polish luxury media emphasise cosmetologist-led rituals. Guest feedback highlights polished service, breakfast variety, and post-hike massages; price/value debates appear among locals comparing newer Zakopane resorts."
+    },
+    {
+        "id": "czarny_potok_resort",
+        "name": "Hotel Czarny Potok Resort SPA",
+        "category": "wellness",
+        "region": "Małopolskie",
+        "lat": 49.407602,
+        "lng": 20.93224,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=49.407602%2C20.93224",
+        "tags": [
+            "spa_resort",
+            "mountains",
+            "nature",
+            "sauna",
+            "family_friendly",
+            "wellness",
+            "massage",
+            "luxury"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.72,
+            "nature_score": 0.9,
+            "family_score": 0.82,
+            "crowd_score": 0.52,
+            "scenic_score": 0.92,
+            "difficulty_score": 0.02,
+            "restoration_score": 0.94
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": true,
+            "best_for": [
+                "mountain_relax",
+                "family_spa",
+                "winter_escape",
+                "nature_reset",
+                "long_weekend"
+            ],
+            "spa_zone": true,
+            "sauna": true,
+            "adults_only_zone": false,
+            "hotel_inside": true
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Czarny_Potok_MS11.jpg/960px-Czarny_Potok_MS11.jpg",
+        "description": "Czarny Potok Resort & SPA sits creek-side in Krynica-Zdrój with indoor pools, saunas, and family apartments steps from the promenade funicular uphill. Małopolska tourism copy promotes year-round mountain sanatorium vibe. Travellers on booking portals mention spacious rooms for ski weeks yet occasionally cite busy pools during school holidays or renovation wing noise—check renovation notices."
+    },
+    {
+        "id": "bukovina_thermal_baths",
+        "name": "Termy BUKOVINA",
+        "category": "wellness",
+        "region": "Małopolskie",
+        "lat": 49.325182,
+        "lng": 20.094169,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=49.325182%2C20.094169",
+        "tags": [
+            "thermal_baths",
+            "mountains",
+            "spa",
+            "family_friendly",
+            "sauna",
+            "outdoor_pools",
+            "winter",
+            "relax"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.36,
+            "nature_score": 0.84,
+            "family_score": 0.92,
+            "crowd_score": 0.86,
+            "scenic_score": 0.94,
+            "difficulty_score": 0.01,
+            "restoration_score": 0.88
+        },
+        "contextualTags": {
+            "crowded_weekends": true,
+            "quiet_offseason": false,
+            "best_for": [
+                "mountain_relax",
+                "thermal_baths",
+                "winter_trip",
+                "family_weekend",
+                "after_ski_relax"
+            ],
+            "spa_zone": true,
+            "sauna": true,
+            "adults_only_zone": false,
+            "hotel_inside": false
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Hotel_Bukovina_-_panoramio.jpg/960px-Hotel_Bukovina_-_panoramio.jpg",
+        "description": "Terma Bukovina anchors Poland’s Tatra visitors with huge outdoor geothermal lanes, après-ski steam, and hotel ski-store synergy in Bukowina Tatrzańska. Operator stats boast high spring flow rates. International guests love snow-backdrop soaking though warn of Christmas-week locker chaos, slippery decks in sub-zero thaws, and premium tab pricing at pool bars."
+    },
+    {
+        "id": "glamping_izery",
+        "name": "Izery Glamping & SPA",
+        "category": "wellness",
+        "region": "Dolnośląskie",
+        "lat": 50.969786,
+        "lng": 15.461551,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=50.969786%2C15.461551",
+        "tags": [
+            "glamping",
+            "forest",
+            "mountains",
+            "spa",
+            "quiet",
+            "nature",
+            "digital_detox",
+            "romantic"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.96,
+            "nature_score": 0.98,
+            "family_score": 0.42,
+            "crowd_score": 0.12,
+            "scenic_score": 0.95,
+            "difficulty_score": 0.04,
+            "restoration_score": 0.99
+        },
+        "contextualTags": {
+            "crowded_weekends": false,
+            "quiet_offseason": true,
+            "best_for": [
+                "deep_reset",
+                "digital_detox",
+                "couple_escape",
+                "forest_bathing",
+                "mindfulness"
+            ],
+            "spa_zone": true,
+            "sauna": true,
+            "adults_only_zone": true,
+            "hotel_inside": false
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Przelecz_Lacznik_Izery.jpg/960px-Przelecz_Lacznik_Izery.jpg",
+        "description": "Izery Glamping & Spa merges geodesic or lodge micro-units with Finnish saunas and dark-sky nights near Świeradów’s mountain approaches; boutique listings stress off-grid wellness. Camper reviews celebrate privacy and starry skies but mention gravel access roads after snow, limited on-site dining options, and bringing groceries for quiet weeks when partner restaurants rotate menus."
+    },
+    {
+        "id": "slowhop_wellness_bieszczady",
+        "name": "Slowhop Wellness Bieszczady",
+        "category": "wellness",
+        "region": "Podkarpackie",
+        "lat": 49.155178,
+        "lng": 22.469003,
+        "google_maps_url": "https://www.google.com/maps/search/?api=1&query=49.155178%2C22.469003",
+        "tags": [
+            "slow_living",
+            "mountains",
+            "wellness",
+            "nature",
+            "quiet",
+            "yoga",
+            "forest",
+            "retreat"
+        ],
+        "aiSignals": {
+            "quiet_score": 0.99,
+            "nature_score": 0.99,
+            "family_score": 0.38,
+            "crowd_score": 0.08,
+            "scenic_score": 0.96,
+            "difficulty_score": 0.03,
+            "restoration_score": 1
+        },
+        "contextualTags": {
+            "crowded_weekends": false,
+            "quiet_offseason": true,
+            "best_for": [
+                "mental_reset",
+                "retreat",
+                "slow_travel",
+                "yoga_escape",
+                "deep_rest"
+            ],
+            "spa_zone": false,
+            "sauna": true,
+            "adults_only_zone": true,
+            "hotel_inside": false
+        },
+        "imagePreviewUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Bieszczady_-_sunrise_from_Chatka_Puchatka_%282%29.jpg/960px-Bieszczady_-_sunrise_from_Chatka_Puchatka_%282%29.jpg",
+        "description": "Represents curated Slowhop-style eco-lodges, cabins, and yoga-friendly stays scattered through the Bieszczady foothills—no single gate, but a category of small hosts emphasising fire stoves, trails, and digital detox. Travel essays celebrate sunrise ridges (e.g. Chatka Puchatka vicinity) and empty roads. Review themes mention remote drives, spotty mobile data as a feature not bug, and wildly varying accommodation standards—read each host’s listing carefully."
+    }
+]

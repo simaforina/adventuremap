@@ -1,0 +1,315 @@
+[
+    {
+      "id": "sleza",
+      "name": "Ślęża",
+      "category": "mountain",
+      "region": "Dolnośląskie",
+      "lat": 50.8647,
+      "lng": 16.7083,
+      "google_maps_url": "https://maps.google.com/?q=50.8647,16.7083",
+      "tags": [
+        "mountains",
+        "forest",
+        "nature",
+        "panoramic_views",
+        "hiking",
+        "family_friendly",
+        "spiritual_place",
+        "half_day_trip",
+        "near_wroclaw"
+      ],
+      "aiSignals": {
+        "quiet_score": 0.52,
+        "nature_score": 0.88,
+        "family_score": 0.78,
+        "crowd_score": 0.72,
+        "scenic_score": 0.74,
+        "difficulty_score": 0.52,
+        "restoration_score": 0.82
+      },
+      "contextualTags": {
+        "crowded_weekends": true,
+        "quiet_offseason": true,
+        "best_for": [
+          "half_day_trip",
+          "forest_reset",
+          "beginner_hiking",
+          "family_hike",
+          "solo_reflection"
+        ]
+      }
+    },
+    {
+      "id": "sniezka",
+      "name": "Śnieżka",
+      "category": "mountain",
+      "region": "Karkonosze",
+      "lat": 50.7365,
+      "lng": 15.7396,
+      "google_maps_url": "https://maps.google.com/?q=50.7365,15.7396",
+      "tags": [
+        "mountains",
+        "alpine",
+        "panoramic_views",
+        "iconic_peak",
+        "windy",
+        "tourist_hotspot",
+        "hiking",
+        "sudetes",
+        "high_altitude"
+      ],
+      "aiSignals": {
+        "quiet_score": 0.2,
+        "nature_score": 0.94,
+        "family_score": 0.58,
+        "crowd_score": 0.95,
+        "scenic_score": 0.99,
+        "difficulty_score": 0.72,
+        "restoration_score": 0.63
+      },
+      "contextualTags": {
+        "crowded_weekends": true,
+        "quiet_offseason": false,
+        "best_for": [
+          "iconic_hike",
+          "epic_views",
+          "sport_hiking",
+          "tourist_experience",
+          "mountain_photography"
+        ]
+      }
+    },
+    {
+      "id": "szczeliniec_wielki",
+      "name": "Szczeliniec Wielki",
+      "category": "mountain",
+      "region": "Dolnośląskie",
+      "lat": 50.4842,
+      "lng": 16.3398,
+      "google_maps_url": "https://maps.google.com/?q=50.4842,16.3398",
+      "tags": [
+        "mountains",
+        "forest",
+        "rock_formations",
+        "viewpoints",
+        "nature",
+        "family_friendly",
+        "national_park",
+        "scenic",
+        "hiking",
+        "labyrinth"
+      ],
+      "aiSignals": {
+        "quiet_score": 0.45,
+        "nature_score": 0.95,
+        "family_score": 0.84,
+        "crowd_score": 0.78,
+        "scenic_score": 0.98,
+        "difficulty_score": 0.42,
+        "restoration_score": 0.74
+      },
+      "contextualTags": {
+        "crowded_weekends": true,
+        "quiet_offseason": true,
+        "best_for": [
+          "family_daytrip",
+          "nature_reset",
+          "photography",
+          "light_hiking",
+          "kids_adventure"
+        ]
+      }
+    },
+    {
+      "id": "bledne_skaly",
+      "name": "Błędne Skały",
+      "category": "mountain",
+      "region": "Dolnośląskie",
+      "lat": 50.4809,
+      "lng": 16.2927,
+      "google_maps_url": "https://maps.google.com/?q=50.4809,16.2927",
+      "tags": [
+        "rock_labyrinth",
+        "forest",
+        "family_friendly",
+        "national_park",
+        "unique_landscape",
+        "kids_friendly",
+        "short_hike",
+        "nature"
+      ],
+      "aiSignals": {
+        "quiet_score": 0.38,
+        "nature_score": 0.91,
+        "family_score": 0.92,
+        "crowd_score": 0.82,
+        "scenic_score": 0.87,
+        "difficulty_score": 0.25,
+        "restoration_score": 0.7
+      },
+      "contextualTags": {
+        "crowded_weekends": true,
+        "quiet_offseason": true,
+        "best_for": [
+          "kids_trip",
+          "short_walk",
+          "summer_daytrip",
+          "casual_exploration",
+          "family_photos"
+        ]
+      }
+    },
+    {
+      "id": "wielka_sowa",
+      "name": "Wielka Sowa",
+      "category": "mountain",
+      "region": "Góry Sowie",
+      "lat": 50.6806,
+      "lng": 16.4856,
+      "google_maps_url": "https://maps.google.com/?q=50.6806,16.4856",
+      "tags": [
+        "mountains",
+        "forest",
+        "viewtower",
+        "hiking",
+        "nature",
+        "moderate_hike",
+        "panoramic_views",
+        "less_commercial"
+      ],
+      "aiSignals": {
+        "quiet_score": 0.66,
+        "nature_score": 0.9,
+        "family_score": 0.72,
+        "crowd_score": 0.58,
+        "scenic_score": 0.83,
+        "difficulty_score": 0.5,
+        "restoration_score": 0.86
+      },
+      "contextualTags": {
+        "crowded_weekends": false,
+        "quiet_offseason": true,
+        "best_for": [
+          "forest_escape",
+          "moderate_hike",
+          "viewtower_trip",
+          "quiet_nature",
+          "autumn_hiking"
+        ]
+      }
+    },
+    {
+      "id": "karpatka",
+      "name": "Karpatka",
+      "category": "mountain",
+      "region": "Dolnośląskie",
+      "lat": 50.9045,
+      "lng": 15.7432,
+      "google_maps_url": "https://maps.google.com/?q=50.9045,15.7432",
+      "tags": [
+        "viewpoint",
+        "short_hike",
+        "nature",
+        "easy_access",
+        "panoramic_views",
+        "family_friendly",
+        "light_activity"
+      ],
+      "aiSignals": {
+        "quiet_score": 0.62,
+        "nature_score": 0.72,
+        "family_score": 0.88,
+        "crowd_score": 0.42,
+        "scenic_score": 0.8,
+        "difficulty_score": 0.18,
+        "restoration_score": 0.78
+      },
+      "contextualTags": {
+        "crowded_weekends": false,
+        "quiet_offseason": true,
+        "best_for": [
+          "quick_stop",
+          "sunset_views",
+          "family_walk",
+          "light_reset",
+          "casual_photography"
+        ]
+      }
+    },
+    {
+      "id": "klodzka_gora",
+      "name": "Kłodzka Góra",
+      "category": "mountain",
+      "region": "Dolnośląskie",
+      "lat": 50.3947,
+      "lng": 16.7652,
+      "google_maps_url": "https://maps.google.com/?q=50.3947,16.7652",
+      "tags": [
+        "mountains",
+        "viewtower",
+        "forest",
+        "less_touristic",
+        "nature",
+        "quiet_hiking",
+        "moderate_hike"
+      ],
+      "aiSignals": {
+        "quiet_score": 0.8,
+        "nature_score": 0.89,
+        "family_score": 0.68,
+        "crowd_score": 0.32,
+        "scenic_score": 0.76,
+        "difficulty_score": 0.44,
+        "restoration_score": 0.9
+      },
+      "contextualTags": {
+        "crowded_weekends": false,
+        "quiet_offseason": true,
+        "best_for": [
+          "quiet_hike",
+          "mental_reset",
+          "forest_bathing",
+          "non_touristy_trip",
+          "slow_travel"
+        ]
+      }
+    },
+    {
+      "id": "okole",
+      "name": "Okole",
+      "category": "mountain",
+      "region": "Dolnośląskie",
+      "lat": 50.8437,
+      "lng": 15.9215,
+      "google_maps_url": "https://maps.google.com/?q=50.8437,15.9215",
+      "tags": [
+        "mountains",
+        "forest",
+        "quiet",
+        "nature",
+        "viewpoints",
+        "less_known",
+        "hiking"
+      ],
+      "aiSignals": {
+        "quiet_score": 0.9,
+        "nature_score": 0.87,
+        "family_score": 0.64,
+        "crowd_score": 0.18,
+        "scenic_score": 0.72,
+        "difficulty_score": 0.48,
+        "restoration_score": 0.94
+      },
+      "contextualTags": {
+        "crowded_weekends": false,
+        "quiet_offseason": true,
+        "best_for": [
+          "deep_reset",
+          "quiet_hiking",
+          "solo_walks",
+          "forest_escape",
+          "mindfulness"
+        ]
+      }
+    }
+  ]

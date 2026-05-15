@@ -1,0 +1,3 @@
+-- Optional: mirror mock JSON into `public.pois` after applying 0001_init.sql.
+-- insert into public.pois (id, name, category, lat, lng, tags, voivodeship_id, metadata)
+-- values (...);
